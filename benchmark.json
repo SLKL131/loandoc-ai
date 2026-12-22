@@ -1,0 +1,1159 @@
+{
+  "packets": [
+    {
+      "docs": [
+        {
+          "source": "packet01_scan1.pdf",
+          "kind": "Loan agreement",
+          "fields": {
+            "File": "AL-2048",
+            "Applicant": "Avery Park",
+            "VIN": "2ABCD57F8KX1 74526",
+            "Sale price": "$24,800.00"
+          },
+          "scores": {
+            "File": 91.2,
+            "Applicant": 96.1,
+            "VIN": 0.0,
+            "Sale price": 96.9
+          },
+          "raw": [
+            "ee",
+            "BAY / AUTO FINANCE",
+            "Loan agreement",
+            "File AL-2048",
+            "Applicant Avery Park",
+            "VIN 2ABCD57F8KX1 74526",
+            "Sale price $24,800.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 200
+        },
+        {
+          "source": "packet01_scan2.pdf",
+          "kind": "Bill of sale",
+          "fields": {
+            "File": "AL-2048",
+            "Applicant": "Avery Park",
+            "VIN": "2ABCD57F8KX174526",
+            "Sale price": "$24,800.00"
+          },
+          "scores": {
+            "File": 93.0,
+            "Applicant": 96.1,
+            "VIN": 90.1,
+            "Sale price": 96.5
+          },
+          "raw": [
+            "Td",
+            "RIDGE / MOTORS",
+            "Bill of sale",
+            "File AL-2048",
+            "Applicant Avery Park",
+            "VIN 2ABCD57F8KX174526",
+            "Sale price $24,800.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 200
+        },
+        {
+          "source": "packet01_scan3.pdf",
+          "kind": "Insurance certificate",
+          "fields": {
+            "File": "AL-2048",
+            "Applicant": "Avery Park",
+            "VIN": "2ABCD57F8KX174596",
+            "Policy": "PC-88324"
+          },
+          "scores": {
+            "File": 93.0,
+            "Applicant": 96.1,
+            "VIN": 91.5,
+            "Policy": 92.0
+          },
+          "raw": [
+            "Td",
+            "COVE / INSURANCE",
+            "Insurance certificate",
+            "File AL-2048",
+            "Applicant Avery Park",
+            "VIN 2ABCD57F8KX174596",
+            "Policy PC-88324",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 200
+        }
+      ],
+      "checks": {
+        "File": "Match",
+        "Applicant": "Match",
+        "Sale price": "Match",
+        "VIN": "Mismatch"
+      }
+    },
+    {
+      "docs": [
+        {
+          "source": "packet02_scan1.pdf",
+          "kind": "Loan agreement",
+          "fields": {
+            "File": "AL-2049",
+            "Applicant": "Jamie Lee",
+            "VIN": "2ABCD57F8KX1 74867",
+            "Sale price": "$25,150.00"
+          },
+          "scores": {
+            "File": 90.5,
+            "Applicant": 96.2,
+            "VIN": 88.7,
+            "Sale price": 96.7
+          },
+          "raw": [
+            "ee",
+            "BAY / AUTO FINANCE",
+            "Loan agreement",
+            "File AL-2049",
+            "Applicant Jamie Lee",
+            "VIN 2ABCD57F8KX1 74867",
+            "Sale price $25,150.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 200
+        },
+        {
+          "source": "packet02_scan2.pdf",
+          "kind": "Bill of sale",
+          "fields": {
+            "File": "AL-2049",
+            "Applicant": "Jamie Lee",
+            "VIN": "2ABCD57F8KX174867",
+            "Sale price": "$25,150.00"
+          },
+          "scores": {
+            "File": 93.1,
+            "Applicant": 96.2,
+            "VIN": 90.5,
+            "Sale price": 96.6
+          },
+          "raw": [
+            "Td",
+            "RIDGE / MOTORS",
+            "Bill of sale",
+            "File AL-2049",
+            "Applicant Jamie Lee",
+            "VIN 2ABCD57F8KX174867",
+            "Sale price $25,150.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 200
+        },
+        {
+          "source": "packet02_scan3.pdf",
+          "kind": "Insurance certificate",
+          "fields": {
+            "File": "AL-2049",
+            "Applicant": "Jamie Lee",
+            "VIN": "2ABCD57F8KX1 74867",
+            "Policy": "PC-88325"
+          },
+          "scores": {
+            "File": 93.1,
+            "Applicant": 96.2,
+            "VIN": 88.7,
+            "Policy": 92.6
+          },
+          "raw": [
+            "Td",
+            "COVE / INSURANCE",
+            "Insurance certificate",
+            "File AL-2049",
+            "Applicant Jamie Lee",
+            "VIN 2ABCD57F8KX1 74867",
+            "Policy PC-88325",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 200
+        }
+      ],
+      "checks": {
+        "File": "Match",
+        "Applicant": "Match",
+        "Sale price": "Match",
+        "VIN": "Mismatch"
+      }
+    },
+    {
+      "docs": [
+        {
+          "source": "packet03_scan1.pdf",
+          "kind": "Loan agreement",
+          "fields": {
+            "File": "AL-2050",
+            "Applicant": "Evan Hall",
+            "VIN": "2ABCD57F8KX175208",
+            "Sale price": "$25,500.00"
+          },
+          "scores": {
+            "File": 92.5,
+            "Applicant": 96.2,
+            "VIN": 90.7,
+            "Sale price": 96.9
+          },
+          "raw": [
+            "ee",
+            "BAY / AUTO FINANCE",
+            "Loan agreement",
+            "File AL-2050",
+            "Applicant Evan Hall",
+            "VIN 2ABCD57F8KX175208",
+            "Sale price $25,500.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 200
+        },
+        {
+          "source": "packet03_scan2.pdf",
+          "kind": "Bill of sale",
+          "fields": {
+            "File": "AL-2050",
+            "Applicant": "Evan Hall",
+            "VIN": "2ABCD57F8KX175208",
+            "Sale price": "$25,500.00"
+          },
+          "scores": {
+            "File": 93.1,
+            "Applicant": 96.2,
+            "VIN": 89.2,
+            "Sale price": 96.4
+          },
+          "raw": [
+            "Td",
+            "RIDGE / MOTORS",
+            "Bill of sale",
+            "File AL-2050",
+            "Applicant Evan Hall",
+            "VIN 2ABCD57F8KX175208",
+            "Sale price $25,500.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 200
+        },
+        {
+          "source": "packet03_scan3.pdf",
+          "kind": "Insurance certificate",
+          "fields": {
+            "File": "AL-2050",
+            "Applicant": "Evan Hall",
+            "VIN": "2ABCD57F8KX175208",
+            "Policy": "PC-88326"
+          },
+          "scores": {
+            "File": 93.1,
+            "Applicant": 96.2,
+            "VIN": 89.2,
+            "Policy": 92.4
+          },
+          "raw": [
+            "Td",
+            "COVE / INSURANCE",
+            "Insurance certificate",
+            "File AL-2050",
+            "Applicant Evan Hall",
+            "VIN 2ABCD57F8KX175208",
+            "Policy PC-88326",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 200
+        }
+      ],
+      "checks": {
+        "File": "Match",
+        "Applicant": "Match",
+        "Sale price": "Match",
+        "VIN": "Match"
+      }
+    },
+    {
+      "docs": [
+        {
+          "source": "packet04_scan1.pdf",
+          "kind": "Loan agreement",
+          "fields": {
+            "File": "AL-2051",
+            "Applicant": "Morgan Fox",
+            "VIN": "2ABCD57F8KX175549",
+            "Sale price": "$25,850.00"
+          },
+          "scores": {
+            "File": 92.5,
+            "Applicant": 96.3,
+            "VIN": 90.7,
+            "Sale price": 96.9
+          },
+          "raw": [
+            "LEE",
+            "BAY / AUTO FINANCE",
+            "Loan agreement",
+            "File AL-2051",
+            "Applicant Morgan Fox",
+            "VIN 2ABCD57F8KX175549",
+            "Sale price $25,850.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 144
+        },
+        {
+          "source": "packet04_scan2.pdf",
+          "kind": "Bill of sale",
+          "fields": {
+            "File": "AL-2051",
+            "Applicant": "Morgan Fox",
+            "VIN": "2ABCD57F8KX175549",
+            "Sale price": "$25,850.00"
+          },
+          "scores": {
+            "File": 91.2,
+            "Applicant": 96.3,
+            "VIN": 90.9,
+            "Sale price": 95.9
+          },
+          "raw": [
+            "a",
+            "RIDGE / MOTORS",
+            "Bill of sale",
+            "File AL-2051",
+            "Applicant Morgan Fox",
+            "VIN 2ABCD57F8KX175549",
+            "Sale price $25,850.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 144
+        },
+        {
+          "source": "packet04_scan3.pdf",
+          "kind": "Insurance certificate",
+          "fields": {
+            "File": "AL-2051",
+            "Applicant": "Morgan Fox",
+            "VIN": "2ABCD57F8KX175519",
+            "Policy": "PC-88327"
+          },
+          "scores": {
+            "File": 92.5,
+            "Applicant": 96.3,
+            "VIN": 88.0,
+            "Policy": 91.8
+          },
+          "raw": [
+            "agg,",
+            "COVE / INSURANCE",
+            "Insurance certificate",
+            "File AL-2051",
+            "Applicant Morgan Fox",
+            "VIN 2ABCD57F8KX175519",
+            "Policy PC-88327",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 144
+        }
+      ],
+      "checks": {
+        "File": "Match",
+        "Applicant": "Match",
+        "Sale price": "Match",
+        "VIN": "Mismatch"
+      }
+    },
+    {
+      "docs": [
+        {
+          "source": "packet05_scan1.pdf",
+          "kind": "Loan agreement",
+          "fields": {
+            "File": "AL-2052",
+            "Applicant": "Robin Diaz",
+            "VIN": "2ABCD57F8KX175890",
+            "Sale price": "$26,200.00"
+          },
+          "scores": {
+            "File": 92.9,
+            "Applicant": 96.4,
+            "VIN": 87.8,
+            "Sale price": 96.9
+          },
+          "raw": [
+            "ag .aQaQaQgCaaa",
+            "BAY / AUTO FINANCE",
+            "Loan agreement",
+            "File AL-2052",
+            "Applicant Robin Diaz",
+            "VIN 2ABCD57F8KX175890",
+            "Sale price $26,200.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 144
+        },
+        {
+          "source": "packet05_scan2.pdf",
+          "kind": "Bill of sale",
+          "fields": {
+            "File": "AL-2052",
+            "Applicant": "Robin Diaz",
+            "VIN": "2ABCD57F8KX175890",
+            "Sale price": "$26,200.00"
+          },
+          "scores": {
+            "File": 92.9,
+            "Applicant": 96.0,
+            "VIN": 87.8,
+            "Sale price": 96.3
+          },
+          "raw": [
+            "a",
+            "RIDGE / MOTORS",
+            "Bill of sale",
+            "File AL-2052",
+            "Applicant Robin Diaz",
+            "VIN 2ABCD57F8KX175890",
+            "Sale price $26,200.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 144
+        },
+        {
+          "source": "packet05_scan3.pdf",
+          "kind": "Insurance certificate",
+          "fields": {
+            "File": "AL-2052",
+            "Applicant": "Robin Diaz",
+            "VIN": "2ABCD57F8KX175890",
+            "Policy": "PC-88328"
+          },
+          "scores": {
+            "File": 90.9,
+            "Applicant": 96.0,
+            "VIN": 90.5,
+            "Policy": 92.1
+          },
+          "raw": [
+            "agg,",
+            "COVE / INSURANCE",
+            "Insurance certificate",
+            "File AL-2052",
+            "Applicant Robin Diaz",
+            "VIN 2ABCD57F8KX175890",
+            "Policy PC-88328",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 144
+        }
+      ],
+      "checks": {
+        "File": "Match",
+        "Applicant": "Match",
+        "Sale price": "Match",
+        "VIN": "Match"
+      }
+    },
+    {
+      "docs": [
+        {
+          "source": "packet06_scan1.pdf",
+          "kind": "Loan agreement",
+          "fields": {
+            "File": "AL-2053",
+            "Applicant": "Drew Patel",
+            "VIN": "2ABCD57F8KX176231",
+            "Sale price": "$26,550.00"
+          },
+          "scores": {
+            "File": 91.3,
+            "Applicant": 95.4,
+            "VIN": 89.2,
+            "Sale price": 96.9
+          },
+          "raw": [
+            "aaa",
+            "BAY / AUTO FINANCE",
+            "Loan agreement",
+            "File AL-2053",
+            "Applicant Drew Patel",
+            "VIN 2ABCD57F8KX176231",
+            "Sale price $26,550.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 144
+        },
+        {
+          "source": "packet06_scan2.pdf",
+          "kind": "Bill of sale",
+          "fields": {
+            "File": "AL-2053",
+            "Applicant": "Drew Patel",
+            "VIN": "2ABCD57F8KX176231",
+            "Sale price": "$26,550.00"
+          },
+          "scores": {
+            "File": 92.4,
+            "Applicant": 93.9,
+            "VIN": 90.9,
+            "Sale price": 96.6
+          },
+          "raw": [
+            "a",
+            "RIDGE / MOTORS",
+            "Bill of sale",
+            "File AL-2053",
+            "Applicant Drew Patel",
+            "VIN 2ABCD57F8KX176231",
+            "Sale price $26,550.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 144
+        },
+        {
+          "source": "packet06_scan3.pdf",
+          "kind": "Insurance certificate",
+          "fields": {
+            "File": "AL-2053",
+            "Applicant": "Drew Patel",
+            "VIN": "2ABCD57F8KX176231",
+            "Policy": "PC-88329"
+          },
+          "scores": {
+            "File": 92.4,
+            "Applicant": 93.9,
+            "VIN": 89.2,
+            "Policy": 91.7
+          },
+          "raw": [
+            "agg,",
+            "COVE / INSURANCE",
+            "Insurance certificate",
+            "File AL-2053",
+            "Applicant Drew Patel",
+            "VIN 2ABCD57F8KX176231",
+            "Policy PC-88329",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 144
+        }
+      ],
+      "checks": {
+        "File": "Match",
+        "Applicant": "Match",
+        "Sale price": "Match",
+        "VIN": "Match"
+      }
+    },
+    {
+      "docs": [
+        {
+          "source": "packet07_scan1.pdf",
+          "kind": "Loan agreement",
+          "fields": {
+            "File": "AL-2054",
+            "Applicant": "Kelly Wu",
+            "VIN": "2ABCD57F8KX176572",
+            "Sale price": "$26,900.00"
+          },
+          "scores": {
+            "File": 90.9,
+            "Applicant": 95.6,
+            "VIN": 91.4,
+            "Sale price": 96.4
+          },
+          "raw": [
+            "ee",
+            "BAY / AUTO FINANCE",
+            "Loan agreement",
+            "File AL-2054",
+            "Applicant Kelly Wu",
+            "VIN 2ABCD57F8KX176572",
+            "Sale price $26,900.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 96
+        },
+        {
+          "source": "packet07_scan2.pdf",
+          "kind": "Bill of sale",
+          "fields": {
+            "File": "AL-2054",
+            "Applicant": "Kelly Wu",
+            "VIN": "2ABCD57F8KX176572",
+            "Sale price": "$26,900.00"
+          },
+          "scores": {
+            "File": 92.1,
+            "Applicant": 96.4,
+            "VIN": 88.9,
+            "Sale price": 96.2
+          },
+          "raw": [
+            "nn",
+            "RIDGE / MOTORS",
+            "Bill of sale",
+            "File AL-2054",
+            "Applicant Kelly Wu",
+            "VIN 2ABCD57F8KX176572",
+            "Sale price $26,900.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 96
+        },
+        {
+          "source": "packet07_scan3.pdf",
+          "kind": "Insurance certificate",
+          "fields": {
+            "File": "AL-2054",
+            "Applicant": "Kelly Wu",
+            "VIN": "2ABCD57F8KX176542",
+            "Policy": "PC-88330"
+          },
+          "scores": {
+            "File": 92.1,
+            "Applicant": 96.4,
+            "VIN": 90.3,
+            "Policy": 92.8
+          },
+          "raw": [
+            "|",
+            "COVE / INSURANCE",
+            "Insurance certificate",
+            "File AL-2054",
+            "Applicant Kelly Wu",
+            "VIN 2ABCD57F8KX176542",
+            "Policy PC-88330",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 96
+        }
+      ],
+      "checks": {
+        "File": "Match",
+        "Applicant": "Match",
+        "Sale price": "Match",
+        "VIN": "Mismatch"
+      }
+    },
+    {
+      "docs": [
+        {
+          "source": "packet08_scan1.pdf",
+          "kind": "Loan agreement",
+          "fields": {
+            "File": "AL-2055",
+            "Applicant": "Quinn Reed",
+            "VIN": "2ABCD57F8KX176913",
+            "Sale price": "$27,250.00"
+          },
+          "scores": {
+            "File": 92.2,
+            "Applicant": 95.7,
+            "VIN": 88.7,
+            "Sale price": 96.7
+          },
+          "raw": [
+            "ee",
+            "BAY / AUTO FINANCE",
+            "Loan agreement",
+            "File AL-2055",
+            "Applicant Quinn Reed",
+            "VIN 2ABCD57F8KX176913",
+            "Sale price $27,250.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 96
+        },
+        {
+          "source": "packet08_scan2.pdf",
+          "kind": "Bill of sale",
+          "fields": {
+            "File": "AL-2055",
+            "Applicant": "Quinn Reed",
+            "VIN": "2ABCD57F8KX176913",
+            "Sale price": "$27,250.00"
+          },
+          "scores": {
+            "File": 91.6,
+            "Applicant": 96.2,
+            "VIN": 88.6,
+            "Sale price": 96.3
+          },
+          "raw": [
+            "nn",
+            "RIDGE / MOTORS",
+            "Bill of sale",
+            "File AL-2055",
+            "Applicant Quinn Reed",
+            "VIN 2ABCD57F8KX176913",
+            "Sale price $27,250.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 96
+        },
+        {
+          "source": "packet08_scan3.pdf",
+          "kind": "Insurance certificate",
+          "fields": {
+            "File": "AL-2055",
+            "Applicant": "Quinn Reed",
+            "VIN": "2ABCD57F8KX176913",
+            "Policy": "PC-88331"
+          },
+          "scores": {
+            "File": 91.6,
+            "Applicant": 96.2,
+            "VIN": 88.6,
+            "Policy": 92.3
+          },
+          "raw": [
+            "|",
+            "COVE / INSURANCE",
+            "Insurance certificate",
+            "File AL-2055",
+            "Applicant Quinn Reed",
+            "VIN 2ABCD57F8KX176913",
+            "Policy PC-88331",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 96
+        }
+      ],
+      "checks": {
+        "File": "Match",
+        "Applicant": "Match",
+        "Sale price": "Match",
+        "VIN": "Match"
+      }
+    },
+    {
+      "docs": [
+        {
+          "source": "packet09_scan1.pdf",
+          "kind": "Loan agreement",
+          "fields": {
+            "File": "AL-2056",
+            "Applicant": "Riley Nash",
+            "VIN": "2ABCD57F8KX177254",
+            "Sale price": "$27,600.00"
+          },
+          "scores": {
+            "File": 91.5,
+            "Applicant": 96.6,
+            "VIN": 90.8,
+            "Sale price": 96.4
+          },
+          "raw": [
+            "ee",
+            "BAY / AUTO FINANCE",
+            "Loan agreement",
+            "File AL-2056",
+            "Applicant Riley Nash",
+            "VIN 2ABCD57F8KX177254",
+            "Sale price $27,600.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 96
+        },
+        {
+          "source": "packet09_scan2.pdf",
+          "kind": "Bill of sale",
+          "fields": {
+            "File": "AL-2056",
+            "Applicant": "Riley Nash",
+            "VIN": "2ABCD57F8KX177254",
+            "Sale price": "$27,600.00"
+          },
+          "scores": {
+            "File": 91.9,
+            "Applicant": 96.1,
+            "VIN": 89.8,
+            "Sale price": 96.7
+          },
+          "raw": [
+            "nn",
+            "RIDGE / MOTORS",
+            "Bill of sale",
+            "File AL-2056",
+            "Applicant Riley Nash",
+            "VIN 2ABCD57F8KX177254",
+            "Sale price $27,600.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 96
+        },
+        {
+          "source": "packet09_scan3.pdf",
+          "kind": "Insurance certificate",
+          "fields": {
+            "File": "AL-2056",
+            "Applicant": "Riley Nash",
+            "VIN": "2ABCD57F8KX177254",
+            "Policy": "PC-88332"
+          },
+          "scores": {
+            "File": 91.9,
+            "Applicant": 96.1,
+            "VIN": 89.8,
+            "Policy": 92.4
+          },
+          "raw": [
+            "|",
+            "COVE / INSURANCE",
+            "Insurance certificate",
+            "File AL-2056",
+            "Applicant Riley Nash",
+            "VIN 2ABCD57F8KX177254",
+            "Policy PC-88332",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 96
+        }
+      ],
+      "checks": {
+        "File": "Match",
+        "Applicant": "Match",
+        "Sale price": "Match",
+        "VIN": "Match"
+      }
+    },
+    {
+      "docs": [
+        {
+          "source": "packet10_scan1.pdf",
+          "kind": "Loan agreement",
+          "fields": {
+            "File": "AL-2057",
+            "Applicant": "Jules Green",
+            "VIN": "2ABCD57F8KX177595",
+            "Sale price": "$27,950.00"
+          },
+          "scores": {
+            "File": 90.6,
+            "Applicant": 96.2,
+            "VIN": 86.8,
+            "Sale price": 95.7
+          },
+          "raw": [
+            "Sa",
+            "BAY / AUTO FINANCE",
+            "Loan agreement",
+            "File AL-2057",
+            "Applicant Jules Green",
+            "VIN 2ABCD57F8KX177595",
+            "Sale price $27,950.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 72
+        },
+        {
+          "source": "packet10_scan2.pdf",
+          "kind": "Bill of sale",
+          "fields": {
+            "File": "AL-2057",
+            "Applicant": "Jules Green",
+            "VIN": "2ABCD57F8KX177595",
+            "Sale price": "$27,950.00"
+          },
+          "scores": {
+            "File": 91.2,
+            "Applicant": 96.1,
+            "VIN": 90.9,
+            "Sale price": 96.7
+          },
+          "raw": [
+            "aaa",
+            "RIDGE / MOTORS",
+            "Bill of sale",
+            "File AL-2057",
+            "Applicant Jules Green",
+            "VIN 2ABCD57F8KX177595",
+            "Sale price $27,950.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 72
+        },
+        {
+          "source": "packet10_scan3.pdf",
+          "kind": "Insurance certificate",
+          "fields": {
+            "File": "AL-2057",
+            "Applicant": "Jules Green",
+            "VIN": "2ABCD57F8KX177565",
+            "Policy": "PC-88333"
+          },
+          "scores": {
+            "File": 91.2,
+            "Applicant": 96.1,
+            "VIN": 91.2,
+            "Policy": 91.4
+          },
+          "raw": [
+            "Sg...",
+            "COVE / INSURANCE",
+            "Insurance certificate",
+            "File AL-2057",
+            "Applicant Jules Green",
+            "VIN 2ABCD57F8KX177565",
+            "Policy PC-88333",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 72
+        }
+      ],
+      "checks": {
+        "File": "Match",
+        "Applicant": "Match",
+        "Sale price": "Match",
+        "VIN": "Mismatch"
+      }
+    },
+    {
+      "docs": [
+        {
+          "source": "packet11_scan1.pdf",
+          "kind": "Loan agreement",
+          "fields": {
+            "File": "AL-2058",
+            "Applicant": "Alex Kim",
+            "VIN": "2ABCD57F8KX177936",
+            "Sale price": "$28,300.00"
+          },
+          "scores": {
+            "File": 91.0,
+            "Applicant": 95.0,
+            "VIN": 90.4,
+            "Sale price": 93.1
+          },
+          "raw": [
+            "Sa",
+            "BAY / AUTO FINANCE",
+            "Loan agreement",
+            "File AL-2058",
+            "Applicant Alex Kim",
+            "VIN 2ABCD57F8KX177936",
+            "Sale price $28,300.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 72
+        },
+        {
+          "source": "packet11_scan2.pdf",
+          "kind": "Bill of sale",
+          "fields": {
+            "File": "AL-2058",
+            "Applicant": "Alex Kim",
+            "VIN": "2ABCD57F8KX177936",
+            "Sale price": "$28,300.00"
+          },
+          "scores": {
+            "File": 90.6,
+            "Applicant": 95.9,
+            "VIN": 89.8,
+            "Sale price": 93.1
+          },
+          "raw": [
+            "aaa",
+            "RIDGE / MOTORS",
+            "Bill of sale",
+            "File AL-2058",
+            "Applicant Alex Kim",
+            "VIN 2ABCD57F8KX177936",
+            "Sale price $28,300.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 72
+        },
+        {
+          "source": "packet11_scan3.pdf",
+          "kind": "Insurance certificate",
+          "fields": {
+            "File": "AL-2058",
+            "Applicant": "Alex Kim",
+            "VIN": "2ABCD57F8KX177936",
+            "Policy": "PC-88334"
+          },
+          "scores": {
+            "File": 90.6,
+            "Applicant": 95.9,
+            "VIN": 89.8,
+            "Policy": 90.6
+          },
+          "raw": [
+            "Sg...",
+            "COVE / INSURANCE",
+            "Insurance certificate",
+            "File AL-2058",
+            "Applicant Alex Kim",
+            "VIN 2ABCD57F8KX177936",
+            "Policy PC-88334",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 72
+        }
+      ],
+      "checks": {
+        "File": "Match",
+        "Applicant": "Match",
+        "Sale price": "Match",
+        "VIN": "Match"
+      }
+    },
+    {
+      "docs": [
+        {
+          "source": "packet12_scan1.pdf",
+          "kind": "Loan agreement",
+          "fields": {
+            "File": "AL-2059",
+            "Applicant": "Blair Cole",
+            "VIN": "2ABCD57F8KX178277",
+            "Sale price": "$28,650.00"
+          },
+          "scores": {
+            "File": 90.5,
+            "Applicant": 96.3,
+            "VIN": 89.0,
+            "Sale price": 92.0
+          },
+          "raw": [
+            "Sa",
+            "BAY / AUTO FINANCE",
+            "Loan agreement",
+            "File AL-2059",
+            "Applicant Blair Cole",
+            "VIN 2ABCD57F8KX178277",
+            "Sale price $28,650.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 72
+        },
+        {
+          "source": "packet12_scan2.pdf",
+          "kind": "Bill of sale",
+          "fields": {
+            "File": "AL-2059",
+            "Applicant": "Blair Cole",
+            "VIN": "2ABCD57F8KX178277",
+            "Sale price": "$28,650.00"
+          },
+          "scores": {
+            "File": 92.0,
+            "Applicant": 96.5,
+            "VIN": 90.9,
+            "Sale price": 96.5
+          },
+          "raw": [
+            "aaa",
+            "RIDGE / MOTORS",
+            "Bill of sale",
+            "File AL-2059",
+            "Applicant Blair Cole",
+            "VIN 2ABCD57F8KX178277",
+            "Sale price $28,650.00",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 72
+        },
+        {
+          "source": "packet12_scan3.pdf",
+          "kind": "Insurance certificate",
+          "fields": {
+            "File": "AL-2059",
+            "Applicant": "Blair Cole",
+            "VIN": "2ABCD57F8KX178277",
+            "Policy": "PC-88335"
+          },
+          "scores": {
+            "File": 91.9,
+            "Applicant": 96.5,
+            "VIN": 89.5,
+            "Policy": 92.8
+          },
+          "raw": [
+            "Sg...",
+            "COVE / INSURANCE",
+            "Insurance certificate",
+            "File AL-2059",
+            "Applicant Blair Cole",
+            "VIN 2ABCD57F8KX178277",
+            "Policy PC-88335",
+            "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+            "Fictional record. No legal or financial validity."
+          ],
+          "dpi": 72
+        }
+      ],
+      "checks": {
+        "File": "Match",
+        "Applicant": "Match",
+        "Sale price": "Match",
+        "VIN": "Match"
+      }
+    }
+  ],
+  "metrics": {
+    "total": 144,
+    "exact": 141,
+    "types": 36,
+    "vin_hits": 4,
+    "false_alerts": 1,
+    "errors": [
+      {
+        "file": "packet01_scan1.pdf",
+        "field": "VIN",
+        "expected": "2ABCD57F8KX174526",
+        "observed": "2ABCD57F8KX1 74526"
+      },
+      {
+        "file": "packet02_scan1.pdf",
+        "field": "VIN",
+        "expected": "2ABCD57F8KX174867",
+        "observed": "2ABCD57F8KX1 74867"
+      },
+      {
+        "file": "packet02_scan3.pdf",
+        "field": "VIN",
+        "expected": "2ABCD57F8KX174867",
+        "observed": "2ABCD57F8KX1 74867"
+      }
+    ]
+  }
+}
