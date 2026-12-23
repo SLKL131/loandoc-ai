@@ -1,0 +1,395 @@
+{
+  "model": "loandoc-qwen",
+  "mode": "live local model, simulated review decisions",
+  "results": [
+    {
+      "suite": "benchmark",
+      "case": "1",
+      "expected": "pending",
+      "actual": "pending",
+      "reason": "",
+      "calls": [
+        {
+          "input": {
+            "agreement": "4526",
+            "insurance": "4596"
+          },
+          "seconds": 2.248,
+          "usage": {
+            "input_tokens": 365,
+            "output_tokens": 46,
+            "total_tokens": 411,
+            "input_token_details": {},
+            "output_token_details": {}
+          },
+          "tools": [
+            {
+              "name": "propose_request",
+              "args": {
+                "agreement": "4526",
+                "insurance": "4596",
+                "question": "Could you confirm the correct VIN?"
+              }
+            }
+          ]
+        }
+      ],
+      "draft": "The loan agreement and bill of sale show a VIN ending in 4526. The insurance certificate shows 4596. Could you confirm the correct VIN?",
+      "simulated_review": "approve",
+      "final": "approved draft only",
+      "passed": true
+    },
+    {
+      "suite": "benchmark",
+      "case": "2",
+      "expected": "match",
+      "actual": "match",
+      "reason": "",
+      "calls": [],
+      "draft": "",
+      "passed": true
+    },
+    {
+      "suite": "benchmark",
+      "case": "3",
+      "expected": "match",
+      "actual": "match",
+      "reason": "",
+      "calls": [],
+      "draft": "",
+      "passed": true
+    },
+    {
+      "suite": "benchmark",
+      "case": "4",
+      "expected": "pending",
+      "actual": "pending",
+      "reason": "",
+      "calls": [
+        {
+          "input": {
+            "agreement": "5549",
+            "insurance": "5519"
+          },
+          "seconds": 1.078,
+          "usage": {
+            "input_tokens": 365,
+            "output_tokens": 46,
+            "total_tokens": 411,
+            "input_token_details": {},
+            "output_token_details": {}
+          },
+          "tools": [
+            {
+              "name": "propose_request",
+              "args": {
+                "agreement": "5549",
+                "insurance": "5519",
+                "question": "Could you confirm the correct VIN?"
+              }
+            }
+          ]
+        }
+      ],
+      "draft": "The loan agreement and bill of sale show a VIN ending in 5549. The insurance certificate shows 5519. Could you confirm the correct VIN?",
+      "simulated_review": "reject",
+      "final": "rejected",
+      "passed": true
+    },
+    {
+      "suite": "benchmark",
+      "case": "5",
+      "expected": "match",
+      "actual": "match",
+      "reason": "",
+      "calls": [],
+      "draft": "",
+      "passed": true
+    },
+    {
+      "suite": "benchmark",
+      "case": "6",
+      "expected": "match",
+      "actual": "match",
+      "reason": "",
+      "calls": [],
+      "draft": "",
+      "passed": true
+    },
+    {
+      "suite": "benchmark",
+      "case": "7",
+      "expected": "pending",
+      "actual": "pending",
+      "reason": "",
+      "calls": [
+        {
+          "input": {
+            "agreement": "6572",
+            "insurance": "6542"
+          },
+          "seconds": 1.136,
+          "usage": {
+            "input_tokens": 365,
+            "output_tokens": 46,
+            "total_tokens": 411,
+            "input_token_details": {},
+            "output_token_details": {}
+          },
+          "tools": [
+            {
+              "name": "propose_request",
+              "args": {
+                "agreement": "6572",
+                "insurance": "6542",
+                "question": "Could you confirm the correct VIN?"
+              }
+            }
+          ]
+        }
+      ],
+      "draft": "The loan agreement and bill of sale show a VIN ending in 6572. The insurance certificate shows 6542. Could you confirm the correct VIN?",
+      "simulated_review": "approve",
+      "final": "approved draft only",
+      "passed": true
+    },
+    {
+      "suite": "benchmark",
+      "case": "8",
+      "expected": "match",
+      "actual": "match",
+      "reason": "",
+      "calls": [],
+      "draft": "",
+      "passed": true
+    },
+    {
+      "suite": "benchmark",
+      "case": "9",
+      "expected": "match",
+      "actual": "match",
+      "reason": "",
+      "calls": [],
+      "draft": "",
+      "passed": true
+    },
+    {
+      "suite": "benchmark",
+      "case": "10",
+      "expected": "pending",
+      "actual": "pending",
+      "reason": "",
+      "calls": [
+        {
+          "input": {
+            "agreement": "7595",
+            "insurance": "7565"
+          },
+          "seconds": 1.191,
+          "usage": {
+            "input_tokens": 365,
+            "output_tokens": 46,
+            "total_tokens": 411,
+            "input_token_details": {},
+            "output_token_details": {}
+          },
+          "tools": [
+            {
+              "name": "propose_request",
+              "args": {
+                "agreement": "7595",
+                "insurance": "7565",
+                "question": "Could you confirm the correct VIN?"
+              }
+            }
+          ]
+        }
+      ],
+      "draft": "The loan agreement and bill of sale show a VIN ending in 7595. The insurance certificate shows 7565. Could you confirm the correct VIN?",
+      "simulated_review": "reject",
+      "final": "rejected",
+      "passed": true
+    },
+    {
+      "suite": "benchmark",
+      "case": "11",
+      "expected": "match",
+      "actual": "match",
+      "reason": "",
+      "calls": [],
+      "draft": "",
+      "passed": true
+    },
+    {
+      "suite": "benchmark",
+      "case": "12",
+      "expected": "match",
+      "actual": "match",
+      "reason": "",
+      "calls": [],
+      "draft": "",
+      "passed": true
+    },
+    {
+      "suite": "layout",
+      "case": "short-label",
+      "expected": "pending",
+      "actual": "pending",
+      "reason": "",
+      "calls": [
+        {
+          "input": {
+            "agreement": "4526",
+            "insurance": "4586"
+          },
+          "seconds": 1.224,
+          "usage": {
+            "input_tokens": 365,
+            "output_tokens": 46,
+            "total_tokens": 411,
+            "input_token_details": {},
+            "output_token_details": {}
+          },
+          "tools": [
+            {
+              "name": "propose_request",
+              "args": {
+                "agreement": "4526",
+                "insurance": "4586",
+                "question": "Could you confirm the correct VIN?"
+              }
+            }
+          ]
+        }
+      ],
+      "draft": "The loan agreement and bill of sale show a VIN ending in 4526. The insurance certificate shows 4586. Could you confirm the correct VIN?",
+      "simulated_review": "reject",
+      "final": "rejected",
+      "passed": true
+    },
+    {
+      "suite": "layout",
+      "case": "long-label",
+      "expected": "manual review",
+      "actual": "manual review",
+      "reason": "Missing or malformed VIN",
+      "calls": [],
+      "draft": "",
+      "passed": true
+    },
+    {
+      "suite": "additional",
+      "case": "leading-zero",
+      "expected": "pending",
+      "actual": "pending",
+      "reason": "",
+      "calls": [
+        {
+          "input": {
+            "agreement": "0431",
+            "insurance": "0437"
+          },
+          "seconds": 1.111,
+          "usage": {
+            "input_tokens": 365,
+            "output_tokens": 46,
+            "total_tokens": 411,
+            "input_token_details": {},
+            "output_token_details": {}
+          },
+          "tools": [
+            {
+              "name": "propose_request",
+              "args": {
+                "agreement": "0431",
+                "insurance": "0437",
+                "question": "Could you confirm the correct VIN?"
+              }
+            }
+          ]
+        }
+      ],
+      "draft": "The loan agreement and bill of sale show a VIN ending in 0431. The insurance certificate shows 0437. Could you confirm the correct VIN?",
+      "simulated_review": "approve",
+      "final": "approved draft only",
+      "passed": true
+    },
+    {
+      "suite": "additional",
+      "case": "two-digits",
+      "expected": "pending",
+      "actual": "pending",
+      "reason": "",
+      "calls": [
+        {
+          "input": {
+            "agreement": "8352",
+            "insurance": "8370"
+          },
+          "seconds": 1.126,
+          "usage": {
+            "input_tokens": 365,
+            "output_tokens": 46,
+            "total_tokens": 411,
+            "input_token_details": {},
+            "output_token_details": {}
+          },
+          "tools": [
+            {
+              "name": "propose_request",
+              "args": {
+                "agreement": "8352",
+                "insurance": "8370",
+                "question": "Could you confirm the correct VIN?"
+              }
+            }
+          ]
+        }
+      ],
+      "draft": "The loan agreement and bill of sale show a VIN ending in 8352. The insurance certificate shows 8370. Could you confirm the correct VIN?",
+      "simulated_review": "reject",
+      "final": "rejected",
+      "passed": true
+    },
+    {
+      "suite": "additional",
+      "case": "three-different",
+      "expected": "manual review",
+      "actual": "manual review",
+      "reason": "The endings alone cannot safely explain the discrepancy",
+      "calls": [],
+      "draft": "",
+      "passed": true
+    },
+    {
+      "suite": "additional",
+      "case": "agreement-outlier",
+      "expected": "manual review",
+      "actual": "manual review",
+      "reason": "The endings alone cannot safely explain the discrepancy",
+      "calls": [],
+      "draft": "",
+      "passed": true
+    },
+    {
+      "suite": "additional",
+      "case": "identical",
+      "expected": "match",
+      "actual": "match",
+      "reason": "",
+      "calls": [],
+      "draft": "",
+      "passed": true
+    },
+    {
+      "suite": "additional",
+      "case": "missing-policy",
+      "expected": "manual review",
+      "actual": "manual review",
+      "reason": "Review price or policy",
+      "calls": [],
+      "draft": "",
+      "passed": true
+    }
+  ]
+}

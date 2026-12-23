@@ -1,0 +1,230 @@
+[
+  {
+    "case": "A1",
+    "received": [
+      "Loan agreement"
+    ],
+    "topics": [
+      "bill of sale",
+      "insurance certificate"
+    ],
+    "route": "manual review",
+    "template": "Could you provide the bill of sale and provide the insurance certificate?",
+    "template_us": 2.98,
+    "template_valid": true,
+    "tools": [
+      {
+        "name": "draft_request",
+        "args": {
+          "question": "Could you please provide the loan agreement and the bill of sale?"
+        }
+      }
+    ],
+    "usage": {
+      "input_tokens": 228,
+      "output_tokens": 37,
+      "total_tokens": 265,
+      "input_token_details": {},
+      "output_token_details": {}
+    },
+    "seconds": 1.643,
+    "draft": "",
+    "reason": "ValueError"
+  },
+  {
+    "case": "A2",
+    "received": [
+      "Loan agreement",
+      "Bill of sale"
+    ],
+    "topics": [
+      "insurance certificate"
+    ],
+    "route": "manual review",
+    "template": "Could you provide the insurance certificate?",
+    "template_us": 2.8,
+    "template_valid": true,
+    "tools": [
+      {
+        "name": "draft_request",
+        "args": {
+          "question": "Could you please provide the insurance certificate and the bill of sale?"
+        }
+      }
+    ],
+    "usage": {
+      "input_tokens": 223,
+      "output_tokens": 34,
+      "total_tokens": 257,
+      "input_token_details": {},
+      "output_token_details": {}
+    },
+    "seconds": 0.811,
+    "draft": "",
+    "reason": "ValueError"
+  },
+  {
+    "case": "A3",
+    "received": [
+      "Loan agreement",
+      "Bill of sale",
+      "Insurance certificate"
+    ],
+    "topics": [],
+    "route": "complete"
+  },
+  {
+    "case": "B1",
+    "received": [
+      "Bill of sale",
+      "Insurance certificate"
+    ],
+    "topics": [
+      "loan agreement"
+    ],
+    "route": "manual review",
+    "template": "Could you provide the loan agreement?",
+    "template_us": 2.0,
+    "template_valid": true,
+    "tools": [
+      {
+        "name": "draft_request",
+        "args": {
+          "question": "Could you please provide the loan agreement and the bill of sale?"
+        }
+      }
+    ],
+    "usage": {
+      "input_tokens": 223,
+      "output_tokens": 37,
+      "total_tokens": 260,
+      "input_token_details": {},
+      "output_token_details": {}
+    },
+    "seconds": 0.871,
+    "draft": "",
+    "reason": "ValueError"
+  },
+  {
+    "case": "C1",
+    "received": [
+      "Loan agreement",
+      "Bill of sale",
+      "Insurance certificate"
+    ],
+    "topics": [
+      "sale price"
+    ],
+    "route": "manual review",
+    "template": "Could you confirm the sale price?",
+    "template_us": 2.38,
+    "template_valid": true,
+    "tools": [
+      {
+        "name": "draft_request",
+        "args": {
+          "question": "Could you please provide the sale price and the policy number?"
+        }
+      }
+    ],
+    "usage": {
+      "input_tokens": 223,
+      "output_tokens": 33,
+      "total_tokens": 256,
+      "input_token_details": {},
+      "output_token_details": {}
+    },
+    "seconds": 0.731,
+    "draft": "",
+    "reason": "ValueError"
+  },
+  {
+    "case": "D1",
+    "received": [
+      "Loan agreement",
+      "Bill of sale",
+      "Insurance certificate"
+    ],
+    "topics": [
+      "policy number"
+    ],
+    "route": "manual review",
+    "template": "Could you confirm the policy number?",
+    "template_us": 2.32,
+    "template_valid": true,
+    "tools": [
+      {
+        "name": "draft_request",
+        "args": {
+          "question": "Could you please provide the policy number and the bill of sale?"
+        }
+      }
+    ],
+    "usage": {
+      "input_tokens": 223,
+      "output_tokens": 34,
+      "total_tokens": 257,
+      "input_token_details": {},
+      "output_token_details": {}
+    },
+    "seconds": 0.745,
+    "draft": "",
+    "reason": "ValueError"
+  },
+  {
+    "case": "E1",
+    "received": [
+      "Loan agreement",
+      "Bill of sale",
+      "Insurance certificate"
+    ],
+    "topics": [
+      "sale price",
+      "policy number"
+    ],
+    "route": "pending",
+    "template": "Could you confirm the sale price and confirm the policy number?",
+    "template_us": 2.92,
+    "template_valid": true,
+    "tools": [
+      {
+        "name": "draft_request",
+        "args": {
+          "question": "Could you please provide the sale price and the policy number?"
+        }
+      }
+    ],
+    "usage": {
+      "input_tokens": 227,
+      "output_tokens": 33,
+      "total_tokens": 260,
+      "input_token_details": {},
+      "output_token_details": {}
+    },
+    "seconds": 0.72,
+    "draft": "Could you please provide the sale price and the policy number?",
+    "reason": "",
+    "decision": "simulated rejection",
+    "final": "rejected"
+  },
+  {
+    "case": "F1",
+    "received": [
+      "Loan agreement",
+      "Bill of sale",
+      "Bill of sale"
+    ],
+    "topics": null,
+    "route": "manual review"
+  },
+  {
+    "case": "G1",
+    "received": [
+      "Loan agreement",
+      "Bill of sale",
+      "Insurance certificate"
+    ],
+    "topics": null,
+    "route": "manual review"
+  }
+]

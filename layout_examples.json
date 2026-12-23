@@ -1,0 +1,127 @@
+[
+  {
+    "docs": [
+      {
+        "kind": "Loan agreement",
+        "fields": {
+          "File": "AL-2048",
+          "Applicant": "Avery Park",
+          "VIN": "2ABCD57F8KX1 74526",
+          "Sale price": "$24,800.00"
+        },
+        "raw": [
+          "ee",
+          "BAY / AUTO FINANCE",
+          "Loan agreement",
+          "File AL-2048",
+          "Applicant Avery Park",
+          "VIN 2ABCD57F8KX1 74526",
+          "Sale price $24,800.00",
+          "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+          "Fictional record. No legal or financial validity."
+        ]
+      },
+      {
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-2048",
+          "Applicant": "Avery Park",
+          "VIN": "2ABCD57F8KX174526",
+          "Sale price": "$24,800.00"
+        },
+        "raw": [
+          "Td",
+          "RIDGE / MOTORS",
+          "Bill of sale",
+          "File AL-2048",
+          "Applicant Avery Park",
+          "VIN 2ABCD57F8KX174526",
+          "Sale price $24,800.00",
+          "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+          "Fictional record. No legal or financial validity."
+        ]
+      },
+      {
+        "kind": "Insurance certificate",
+        "fields": {
+          "Policy": "PC-73915",
+          "VIN": "2ABCD57F8KX174586",
+          "File": "AL-2048",
+          "Applicant": "Avery Park"
+        },
+        "raw": [
+          "en",
+          "SAMPLE / VEHICLE COVERAGE",
+          "Insurance certificate",
+          "Policy PC-73915",
+          "VIN 2ABCD57F8KX174586",
+          "File AL-2048",
+          "Applicant Avery Park",
+          "FICTIONAL DATA / TRAINING EXAMPLE ONLY"
+        ]
+      }
+    ]
+  },
+  {
+    "docs": [
+      {
+        "kind": "Loan agreement",
+        "fields": {
+          "File": "AL-2048",
+          "Applicant": "Avery Park",
+          "VIN": "2ABCD57F8KX1 74526",
+          "Sale price": "$24,800.00"
+        },
+        "raw": [
+          "ee",
+          "BAY / AUTO FINANCE",
+          "Loan agreement",
+          "File AL-2048",
+          "Applicant Avery Park",
+          "VIN 2ABCD57F8KX1 74526",
+          "Sale price $24,800.00",
+          "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+          "Fictional record. No legal or financial validity."
+        ]
+      },
+      {
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-2048",
+          "Applicant": "Avery Park",
+          "VIN": "2ABCD57F8KX174526",
+          "Sale price": "$24,800.00"
+        },
+        "raw": [
+          "Td",
+          "RIDGE / MOTORS",
+          "Bill of sale",
+          "File AL-2048",
+          "Applicant Avery Park",
+          "VIN 2ABCD57F8KX174526",
+          "Sale price $24,800.00",
+          "SYNTHETIC SAMPLE / FOR TESTING ONLY",
+          "Fictional record. No legal or financial validity."
+        ]
+      },
+      {
+        "kind": "Insurance certificate",
+        "fields": {
+          "Policy": "PC-73915",
+          "File": "AL-2048",
+          "Applicant": "Avery Park"
+        },
+        "raw": [
+          "en",
+          "SAMPLE / VEHICLE COVERAGE",
+          "Insurance certificate",
+          "Policy PC-73915",
+          "Vehicle identification number 2ABCD57F8KX174586",
+          "File AL-2048",
+          "Applicant Avery Park",
+          "FICTIONAL DATA / TRAINING EXAMPLE ONLY"
+        ]
+      }
+    ]
+  }
+]

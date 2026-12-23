@@ -1,0 +1,3595 @@
+{
+  "split": "holdout",
+  "pages": 60,
+  "styles": [
+    9,
+    10,
+    11
+  ],
+  "updated_median_seconds": 0.3555,
+  "median_seconds": 0.3405,
+  "baseline": {
+    "exact": 172,
+    "fields": 240,
+    "types": 60,
+    "tp": 0,
+    "fp": 0,
+    "fn": 10,
+    "tn": 10,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "manual": 20,
+    "cases": [
+      {
+        "index": 60,
+        "planted": true,
+        "route": "manual review"
+      },
+      {
+        "index": 61,
+        "planted": false,
+        "route": "manual review"
+      },
+      {
+        "index": 62,
+        "planted": true,
+        "route": "manual review"
+      },
+      {
+        "index": 63,
+        "planted": false,
+        "route": "manual review"
+      },
+      {
+        "index": 64,
+        "planted": true,
+        "route": "manual review"
+      },
+      {
+        "index": 65,
+        "planted": false,
+        "route": "manual review"
+      },
+      {
+        "index": 66,
+        "planted": true,
+        "route": "manual review"
+      },
+      {
+        "index": 67,
+        "planted": false,
+        "route": "manual review"
+      },
+      {
+        "index": 68,
+        "planted": true,
+        "route": "manual review"
+      },
+      {
+        "index": 69,
+        "planted": false,
+        "route": "manual review"
+      },
+      {
+        "index": 70,
+        "planted": true,
+        "route": "manual review"
+      },
+      {
+        "index": 71,
+        "planted": false,
+        "route": "manual review"
+      },
+      {
+        "index": 72,
+        "planted": true,
+        "route": "manual review"
+      },
+      {
+        "index": 73,
+        "planted": false,
+        "route": "manual review"
+      },
+      {
+        "index": 74,
+        "planted": true,
+        "route": "manual review"
+      },
+      {
+        "index": 75,
+        "planted": false,
+        "route": "manual review"
+      },
+      {
+        "index": 76,
+        "planted": true,
+        "route": "manual review"
+      },
+      {
+        "index": 77,
+        "planted": false,
+        "route": "manual review"
+      },
+      {
+        "index": 78,
+        "planted": true,
+        "route": "manual review"
+      },
+      {
+        "index": 79,
+        "planted": false,
+        "route": "manual review"
+      }
+    ],
+    "errors": [
+      {
+        "file": "layout_60_1.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX307620"
+      },
+      {
+        "file": "layout_60_2.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX307623"
+      },
+      {
+        "file": "layout_61_1.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX307747"
+      },
+      {
+        "file": "layout_61_2.pdf",
+        "field": "File",
+        "observed": "AL-3161 . |",
+        "expected": "AL-3161"
+      },
+      {
+        "file": "layout_61_2.pdf",
+        "field": "Applicant",
+        "observed": "Jamie Lee |",
+        "expected": "Jamie Lee"
+      },
+      {
+        "file": "layout_61_2.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX307747"
+      },
+      {
+        "file": "layout_61_2.pdf",
+        "field": "Policy",
+        "observed": ". PC-50061",
+        "expected": "PC-50061"
+      },
+      {
+        "file": "layout_62_1.pdf",
+        "field": "File",
+        "observed": null,
+        "expected": "AL-3162"
+      },
+      {
+        "file": "layout_62_1.pdf",
+        "field": "Applicant",
+        "observed": "Evan Hall : oo",
+        "expected": "Evan Hall"
+      },
+      {
+        "file": "layout_62_1.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX307874"
+      },
+      {
+        "file": "layout_62_1.pdf",
+        "field": "Sale price",
+        "observed": null,
+        "expected": "$30,362.00"
+      },
+      {
+        "file": "layout_62_2.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX307877"
+      },
+      {
+        "file": "layout_63_0.pdf",
+        "field": "Applicant",
+        "observed": null,
+        "expected": "Morgan Fox"
+      },
+      {
+        "file": "layout_63_0.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX308001"
+      },
+      {
+        "file": "layout_63_1.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX308001"
+      },
+      {
+        "file": "layout_63_2.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX308001"
+      },
+      {
+        "file": "layout_64_1.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX308128"
+      },
+      {
+        "file": "layout_64_2.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX308121"
+      },
+      {
+        "file": "layout_65_1.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX308255"
+      },
+      {
+        "file": "layout_65_2.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX308255"
+      },
+      {
+        "file": "layout_65_2.pdf",
+        "field": "Policy",
+        "observed": "PC-50065. |",
+        "expected": "PC-50065"
+      },
+      {
+        "file": "layout_66_1.pdf",
+        "field": "File",
+        "observed": null,
+        "expected": "AL-3166"
+      },
+      {
+        "file": "layout_66_1.pdf",
+        "field": "Applicant",
+        "observed": "kelly Wu - - | | - |",
+        "expected": "Kelly Wu"
+      },
+      {
+        "file": "layout_66_1.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX308382"
+      },
+      {
+        "file": "layout_66_1.pdf",
+        "field": "Sale price",
+        "observed": null,
+        "expected": "$30,966.00"
+      },
+      {
+        "file": "layout_66_2.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX308385"
+      },
+      {
+        "file": "layout_67_0.pdf",
+        "field": "File",
+        "observed": "AL-3167 |",
+        "expected": "AL-3167"
+      },
+      {
+        "file": "layout_67_1.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX308509"
+      },
+      {
+        "file": "layout_67_2.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX308509"
+      },
+      {
+        "file": "layout_68_1.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX308636"
+      },
+      {
+        "file": "layout_68_2.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX308639"
+      },
+      {
+        "file": "layout_69_1.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX308763"
+      },
+      {
+        "file": "layout_69_2.pdf",
+        "field": "File",
+        "observed": "AL-3169 .",
+        "expected": "AL-3169"
+      },
+      {
+        "file": "layout_69_2.pdf",
+        "field": "Applicant",
+        "observed": ". Jules Green",
+        "expected": "Jules Green"
+      },
+      {
+        "file": "layout_69_2.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX308763"
+      },
+      {
+        "file": "layout_69_2.pdf",
+        "field": "Policy",
+        "observed": "PC-50069 | |",
+        "expected": "PC-50069"
+      },
+      {
+        "file": "layout_70_1.pdf",
+        "field": "File",
+        "observed": null,
+        "expected": "AL-3170"
+      },
+      {
+        "file": "layout_70_1.pdf",
+        "field": "Applicant",
+        "observed": "ates Kim | | : - -",
+        "expected": "Alex Kim"
+      },
+      {
+        "file": "layout_70_1.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX308890"
+      },
+      {
+        "file": "layout_70_1.pdf",
+        "field": "Sale price",
+        "observed": null,
+        "expected": "$31,570.00"
+      },
+      {
+        "file": "layout_70_2.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX308893"
+      },
+      {
+        "file": "layout_71_1.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX309017"
+      },
+      {
+        "file": "layout_71_2.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX309017"
+      },
+      {
+        "file": "layout_72_1.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX309144"
+      },
+      {
+        "file": "layout_72_2.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX309147"
+      },
+      {
+        "file": "layout_73_1.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX309271"
+      },
+      {
+        "file": "layout_73_2.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX309271"
+      },
+      {
+        "file": "layout_74_1.pdf",
+        "field": "File",
+        "observed": "aAL-3174 a | . | 7 -",
+        "expected": "AL-3174"
+      },
+      {
+        "file": "layout_74_1.pdf",
+        "field": "Applicant",
+        "observed": "nvan Hall | |",
+        "expected": "Evan Hall"
+      },
+      {
+        "file": "layout_74_1.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX309398"
+      },
+      {
+        "file": "layout_74_1.pdf",
+        "field": "Sale price",
+        "observed": "| js, 11d. | : :",
+        "expected": "$32,174.00"
+      },
+      {
+        "file": "layout_74_2.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX309391"
+      },
+      {
+        "file": "layout_75_0.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX309525"
+      },
+      {
+        "file": "layout_75_1.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX309525"
+      },
+      {
+        "file": "layout_75_2.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX309525"
+      },
+      {
+        "file": "layout_76_1.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX309652"
+      },
+      {
+        "file": "layout_76_2.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX309655"
+      },
+      {
+        "file": "layout_77_1.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX309779"
+      },
+      {
+        "file": "layout_77_2.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX309779"
+      },
+      {
+        "file": "layout_77_2.pdf",
+        "field": "Policy",
+        "observed": "_PC-50077",
+        "expected": "PC-50077"
+      },
+      {
+        "file": "layout_78_1.pdf",
+        "field": "File",
+        "observed": "aL-3t78 . | a",
+        "expected": "AL-3178"
+      },
+      {
+        "file": "layout_78_1.pdf",
+        "field": "Applicant",
+        "observed": null,
+        "expected": "Kelly Wu"
+      },
+      {
+        "file": "layout_78_1.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX309906"
+      },
+      {
+        "file": "layout_78_1.pdf",
+        "field": "Sale price",
+        "observed": "$32,778.00 | ee",
+        "expected": "$32,778.00"
+      },
+      {
+        "file": "layout_78_2.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX309909"
+      },
+      {
+        "file": "layout_79_0.pdf",
+        "field": "Applicant",
+        "observed": null,
+        "expected": "Quinn Reed"
+      },
+      {
+        "file": "layout_79_1.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX310033"
+      },
+      {
+        "file": "layout_79_2.pdf",
+        "field": "VIN",
+        "observed": null,
+        "expected": "2ABCD57F8KX310033"
+      }
+    ]
+  },
+  "expanded": {
+    "exact": 233,
+    "fields": 240,
+    "types": 60,
+    "tp": 5,
+    "fp": 0,
+    "fn": 5,
+    "tn": 10,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6667,
+    "manual": 6,
+    "cases": [
+      {
+        "index": 60,
+        "planted": true,
+        "route": "manual review"
+      },
+      {
+        "index": 61,
+        "planted": false,
+        "route": "match"
+      },
+      {
+        "index": 62,
+        "planted": true,
+        "route": "candidate"
+      },
+      {
+        "index": 63,
+        "planted": false,
+        "route": "match"
+      },
+      {
+        "index": 64,
+        "planted": true,
+        "route": "manual review"
+      },
+      {
+        "index": 65,
+        "planted": false,
+        "route": "manual review"
+      },
+      {
+        "index": 66,
+        "planted": true,
+        "route": "candidate"
+      },
+      {
+        "index": 67,
+        "planted": false,
+        "route": "match"
+      },
+      {
+        "index": 68,
+        "planted": true,
+        "route": "manual review"
+      },
+      {
+        "index": 69,
+        "planted": false,
+        "route": "match"
+      },
+      {
+        "index": 70,
+        "planted": true,
+        "route": "candidate"
+      },
+      {
+        "index": 71,
+        "planted": false,
+        "route": "match"
+      },
+      {
+        "index": 72,
+        "planted": true,
+        "route": "manual review"
+      },
+      {
+        "index": 73,
+        "planted": false,
+        "route": "match"
+      },
+      {
+        "index": 74,
+        "planted": true,
+        "route": "candidate"
+      },
+      {
+        "index": 75,
+        "planted": false,
+        "route": "match"
+      },
+      {
+        "index": 76,
+        "planted": true,
+        "route": "manual review"
+      },
+      {
+        "index": 77,
+        "planted": false,
+        "route": "match"
+      },
+      {
+        "index": 78,
+        "planted": true,
+        "route": "candidate"
+      },
+      {
+        "index": 79,
+        "planted": false,
+        "route": "match"
+      }
+    ],
+    "errors": [
+      {
+        "file": "layout_60_2.pdf",
+        "field": "VIN",
+        "observed": "2ABCDS57F8KX307623",
+        "expected": "2ABCD57F8KX307623"
+      },
+      {
+        "file": "layout_64_2.pdf",
+        "field": "VIN",
+        "observed": "2ABCDS57F8KX308121",
+        "expected": "2ABCD57F8KX308121"
+      },
+      {
+        "file": "layout_65_1.pdf",
+        "field": "VIN",
+        "observed": "2ABCDS57F8KX308255",
+        "expected": "2ABCD57F8KX308255"
+      },
+      {
+        "file": "layout_68_2.pdf",
+        "field": "VIN",
+        "observed": "2ABCDS5S7F8KX308639",
+        "expected": "2ABCD57F8KX308639"
+      },
+      {
+        "file": "layout_72_2.pdf",
+        "field": "VIN",
+        "observed": "2ABCDS57F8KX309147",
+        "expected": "2ABCD57F8KX309147"
+      },
+      {
+        "file": "layout_72_2.pdf",
+        "field": "Policy",
+        "observed": "PC-5S0072",
+        "expected": "PC-50072"
+      },
+      {
+        "file": "layout_76_2.pdf",
+        "field": "VIN",
+        "observed": "2ABCDS7F8KX309655",
+        "expected": "2ABCD57F8KX309655"
+      }
+    ]
+  },
+  "records": [
+    {
+      "index": 60,
+      "doc": 0,
+      "style": 9,
+      "effect": "clean",
+      "record": {
+        "source": "layout_60_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$30,060.00",
+          "Applicant": "Avery Park",
+          "File": "AL-3160",
+          "VIN": "2ABCD57F8KX307620"
+        },
+        "scores": {
+          "Sale price": 96.3,
+          "Applicant": 95.5,
+          "File": 92.6,
+          "VIN": 86.7
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $30,060.00",
+          "Applicant Avery Park",
+          "File AL-3160",
+          "VIN 2ABCD57F8KX307620",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3402,
+      "revised": {
+        "source": "layout_60_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$30,060.00",
+          "Applicant": "Avery Park",
+          "File": "AL-3160",
+          "VIN": "2ABCD57F8KX307620"
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $30,060.00",
+          "Applicant Avery Park",
+          "File AL-3160",
+          "VIN 2ABCD57F8KX307620",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3171
+    },
+    {
+      "index": 60,
+      "doc": 1,
+      "style": 10,
+      "effect": "tilt",
+      "record": {
+        "source": "layout_60_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3160",
+          "Sale price": "$30,060.00",
+          "Applicant": "Avery Park"
+        },
+        "scores": {
+          "File": 87.5,
+          "Sale price": 96.2,
+          "Applicant": 96.3
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3160",
+          "Vehicle identification number 2ABCD57F8KX307620",
+          "Sale price $30,060.00",
+          "Applicant Avery Park",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3651,
+      "revised": {
+        "source": "layout_60_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3160",
+          "VIN": "2ABCD57F8KX307620",
+          "Sale price": "$30,060.00",
+          "Applicant": "Avery Park"
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3160",
+          "Vehicle identification number 2ABCD57F8KX307620",
+          "Sale price $30,060.00",
+          "Applicant Avery Park",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3352
+    },
+    {
+      "index": 60,
+      "doc": 2,
+      "style": 11,
+      "effect": "blur",
+      "record": {
+        "source": "layout_60_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Avery Park",
+          "Policy": "PC-50060",
+          "File": "AL-3160"
+        },
+        "scores": {
+          "Applicant": 74.6,
+          "Policy": 67.6,
+          "File": 91.4
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Avery Park",
+          "Policy PC-50060",
+          "File AL-3160",
+          "Vehicle ID number 2ABCDS57F8KX307623",
+          "FICTIONAL SAMPLE FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3595,
+      "revised": {
+        "source": "layout_60_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Avery Park",
+          "Policy": "PC-50060",
+          "File": "AL-3160",
+          "VIN": "2ABCDS57F8KX307623"
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Avery Park",
+          "Policy PC-50060",
+          "File AL-3160",
+          "Vehicle ID number 2ABCDS57F8KX307623",
+          "FICTIONAL SAMPLE FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3277
+    },
+    {
+      "index": 61,
+      "doc": 0,
+      "style": 9,
+      "effect": "tilt",
+      "record": {
+        "source": "layout_61_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$30,211.00",
+          "Applicant": "Jamie Lee",
+          "File": "AL-3161",
+          "VIN": "2ABCD57F8KX307747"
+        },
+        "scores": {
+          "Sale price": 90.6,
+          "Applicant": 96.0,
+          "File": 87.2,
+          "VIN": 78.8
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $30,211.00",
+          "Applicant Jamie Lee",
+          "File AL-3161",
+          "VIN 2ABCD57F8KX307747",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3341,
+      "revised": {
+        "source": "layout_61_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$30,211.00",
+          "Applicant": "Jamie Lee",
+          "File": "AL-3161",
+          "VIN": "2ABCD57F8KX307747"
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $30,211.00",
+          "Applicant Jamie Lee",
+          "File AL-3161",
+          "VIN 2ABCD57F8KX307747",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3122
+    },
+    {
+      "index": 61,
+      "doc": 1,
+      "style": 10,
+      "effect": "blur",
+      "record": {
+        "source": "layout_61_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3161",
+          "Sale price": "$30,211.00",
+          "Applicant": "Jamie Lee"
+        },
+        "scores": {
+          "File": 75.3,
+          "Sale price": 96.0,
+          "Applicant": 96.1
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3161",
+          "Vehicle identification number 2ABCD57F8KX307747",
+          "Sale price $30,211.00",
+          "Applicant Jamie Lee",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3629,
+      "revised": {
+        "source": "layout_61_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3161",
+          "VIN": "2ABCD57F8KX307747",
+          "Sale price": "$30,211.00",
+          "Applicant": "Jamie Lee"
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3161",
+          "Vehicle identification number 2ABCD57F8KX307747",
+          "Sale price $30,211.00",
+          "Applicant Jamie Lee",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3833
+    },
+    {
+      "index": 61,
+      "doc": 2,
+      "style": 11,
+      "effect": "noise",
+      "record": {
+        "source": "layout_61_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Jamie Lee |",
+          "Policy": ". PC-50061",
+          "File": "AL-3161 . |"
+        },
+        "scores": {
+          "Applicant": 65.6,
+          "Policy": 84.9,
+          "File": 7.7
+        },
+        "raw": [
+          "Insurance certificate _ .",
+          "Applicant Jamie Lee |",
+          "Policy . PC-50061",
+          "File AL-3161 . |",
+          "Vehicle ID number 2ABCDSTF8KX307747 |",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3757,
+      "revised": {
+        "source": "layout_61_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Jamie Lee",
+          "Policy": "PC-50061",
+          "File": "AL-3161",
+          "VIN": "2ABCD57F8KX307747"
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Jamie Lee",
+          "Policy PC-50061",
+          "File AL-3161",
+          "Vehicle ID number 2ABCD57F8KX307747",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.388
+    },
+    {
+      "index": 62,
+      "doc": 0,
+      "style": 9,
+      "effect": "blur",
+      "record": {
+        "source": "layout_62_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$30,362.00",
+          "Applicant": "Evan Hall",
+          "File": "AL-3162",
+          "VIN": "2ABCD57F8KX307874"
+        },
+        "scores": {
+          "Sale price": 93.3,
+          "Applicant": 93.9,
+          "File": 91.6,
+          "VIN": 84.1
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $30,362.00",
+          "Applicant Evan Hall",
+          "File AL-3162",
+          "VIN 2ABCD57F8KX307874",
+          "FICTIONAL SAMPLE FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3359,
+      "revised": {
+        "source": "layout_62_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$30,362.00",
+          "Applicant": "Evan Hall",
+          "File": "AL-3162",
+          "VIN": "2ABCD57F8KX307874"
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $30,362.00",
+          "Applicant Evan Hall",
+          "File AL-3162",
+          "VIN 2ABCD57F8KX307874",
+          "FICTIONAL SAMPLE FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3605
+    },
+    {
+      "index": 62,
+      "doc": 1,
+      "style": 10,
+      "effect": "noise",
+      "record": {
+        "source": "layout_62_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "Applicant": "Evan Hall : oo"
+        },
+        "scores": {
+          "Applicant": 0.0
+        },
+        "raw": [
+          "Bill of sale \u00a9 | - | _",
+          "| File sashes . ve - | |",
+          "| Vehicle identification number 2ABCDS7ESKX307874",
+          "| sele\" pride 430, 368.00 am . . a",
+          "applicant Evan Hall : oo",
+          "; mone ease / \u2014 ONLY Oo | | ."
+        ]
+      },
+      "seconds": 0.3952,
+      "revised": {
+        "source": "layout_62_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3162",
+          "VIN": "2ABCD57F8KX307874",
+          "Sale price": "$30,362.00",
+          "Applicant": "Evan Hall"
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3162",
+          "Vehicle identification number 2ABCD57F8KX307874",
+          "Sale price $30,362.00",
+          "Applicant Evan Hall",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3472
+    },
+    {
+      "index": 62,
+      "doc": 2,
+      "style": 11,
+      "effect": "clean",
+      "record": {
+        "source": "layout_62_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Evan Hall",
+          "Policy": "PC-50062",
+          "File": "AL-3162"
+        },
+        "scores": {
+          "Applicant": 95.7,
+          "Policy": 90.9,
+          "File": 91.8
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Evan Hall",
+          "Policy PC-50062",
+          "File AL-3162",
+          "Vehicle ID number 2ABCD57F8KX307877",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3058,
+      "revised": {
+        "source": "layout_62_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Evan Hall",
+          "Policy": "PC-50062",
+          "File": "AL-3162",
+          "VIN": "2ABCD57F8KX307877"
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Evan Hall",
+          "Policy PC-50062",
+          "File AL-3162",
+          "Vehicle ID number 2ABCD57F8KX307877",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3353
+    },
+    {
+      "index": 63,
+      "doc": 0,
+      "style": 9,
+      "effect": "noise",
+      "record": {
+        "source": "layout_63_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$30,513.00",
+          "File": "AL-3163"
+        },
+        "scores": {
+          "Sale price": 95.3,
+          "File": 80.8
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $30,513.00",
+          "Applicant. Morgan Fox",
+          "File AL-3163",
+          "VIN: 2ABCD57F8KX308001",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY ,"
+        ]
+      },
+      "seconds": 0.3264,
+      "revised": {
+        "source": "layout_63_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$30,513.00",
+          "Applicant": "Morgan Fox",
+          "File": "AL-3163",
+          "VIN": "2ABCD57F8KX308001"
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $30,513.00",
+          "Applicant Morgan Fox",
+          "File AL-3163",
+          "VIN 2ABCD57F8KX308001",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3503
+    },
+    {
+      "index": 63,
+      "doc": 1,
+      "style": 10,
+      "effect": "clean",
+      "record": {
+        "source": "layout_63_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3163",
+          "Sale price": "$30,513.00",
+          "Applicant": "Morgan Fox"
+        },
+        "scores": {
+          "File": 85.9,
+          "Sale price": 96.8,
+          "Applicant": 96.6
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3163",
+          "Vehicle identification number 2ABCD57F8KX308001",
+          "Sale price $30,513.00",
+          "Applicant Morgan Fox",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.2956,
+      "revised": {
+        "source": "layout_63_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3163",
+          "VIN": "2ABCD57F8KX308001",
+          "Sale price": "$30,513.00",
+          "Applicant": "Morgan Fox"
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3163",
+          "Vehicle identification number 2ABCD57F8KX308001",
+          "Sale price $30,513.00",
+          "Applicant Morgan Fox",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3561
+    },
+    {
+      "index": 63,
+      "doc": 2,
+      "style": 11,
+      "effect": "tilt",
+      "record": {
+        "source": "layout_63_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Morgan Fox",
+          "Policy": "PC-50063",
+          "File": "AL-3163"
+        },
+        "scores": {
+          "Applicant": 96.0,
+          "Policy": 83.9,
+          "File": 92.4
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Morgan Fox",
+          "Policy PC-50063",
+          "File AL-3163",
+          "Vehicle ID number 2ABCD57F8KX308001",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3204,
+      "revised": {
+        "source": "layout_63_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Morgan Fox",
+          "Policy": "PC-50063",
+          "File": "AL-3163",
+          "VIN": "2ABCD57F8KX308001"
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Morgan Fox",
+          "Policy PC-50063",
+          "File AL-3163",
+          "Vehicle ID number 2ABCD57F8KX308001",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.43
+    },
+    {
+      "index": 64,
+      "doc": 0,
+      "style": 9,
+      "effect": "clean",
+      "record": {
+        "source": "layout_64_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$30,664.00",
+          "Applicant": "Robin Diaz",
+          "File": "AL-3164",
+          "VIN": "2ABCD57F8KX308128"
+        },
+        "scores": {
+          "Sale price": 96.4,
+          "Applicant": 95.8,
+          "File": 91.8,
+          "VIN": 89.5
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $30,664.00",
+          "Applicant Robin Diaz",
+          "File AL-3164",
+          "VIN 2ABCD57F8KX308128",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3608,
+      "revised": {
+        "source": "layout_64_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$30,664.00",
+          "Applicant": "Robin Diaz",
+          "File": "AL-3164",
+          "VIN": "2ABCD57F8KX308128"
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $30,664.00",
+          "Applicant Robin Diaz",
+          "File AL-3164",
+          "VIN 2ABCD57F8KX308128",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3614
+    },
+    {
+      "index": 64,
+      "doc": 1,
+      "style": 10,
+      "effect": "tilt",
+      "record": {
+        "source": "layout_64_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3164",
+          "Sale price": "$30,664.00",
+          "Applicant": "Robin Diaz"
+        },
+        "scores": {
+          "File": 87.1,
+          "Sale price": 88.1,
+          "Applicant": 96.2
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3164",
+          "Vehicle identification number 2ABCD57F8KX308128",
+          "Sale price $30,664.00",
+          "Applicant Robin Diaz",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3665,
+      "revised": {
+        "source": "layout_64_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3164",
+          "VIN": "2ABCD57F8KX308128",
+          "Sale price": "$30,664.00",
+          "Applicant": "Robin Diaz"
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3164",
+          "Vehicle identification number 2ABCD57F8KX308128",
+          "Sale price $30,664.00",
+          "Applicant Robin Diaz",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3288
+    },
+    {
+      "index": 64,
+      "doc": 2,
+      "style": 11,
+      "effect": "blur",
+      "record": {
+        "source": "layout_64_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Robin Diaz",
+          "Policy": "PC-50064",
+          "File": "AL-3164"
+        },
+        "scores": {
+          "Applicant": 95.5,
+          "Policy": 73.1,
+          "File": 90.5
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Robin Diaz",
+          "Policy PC-50064",
+          "File AL-3164",
+          "Vehicle ID number 2ABCDS57F8KX308121",
+          "FICTIONAL SAMPLE FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3612,
+      "revised": {
+        "source": "layout_64_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Robin Diaz",
+          "Policy": "PC-50064",
+          "File": "AL-3164",
+          "VIN": "2ABCDS57F8KX308121"
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Robin Diaz",
+          "Policy PC-50064",
+          "File AL-3164",
+          "Vehicle ID number 2ABCDS57F8KX308121",
+          "FICTIONAL SAMPLE FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3092
+    },
+    {
+      "index": 65,
+      "doc": 0,
+      "style": 9,
+      "effect": "tilt",
+      "record": {
+        "source": "layout_65_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$30,815.00",
+          "Applicant": "Drew Patel",
+          "File": "AL-3165",
+          "VIN": "2ABCD57F8KX308255"
+        },
+        "scores": {
+          "Sale price": 92.8,
+          "Applicant": 96.6,
+          "File": 86.7,
+          "VIN": 76.7
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $30,815.00",
+          "Applicant Drew Patel",
+          "File AL-3165",
+          "VIN 2ABCD57F8KX308255",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3067,
+      "revised": {
+        "source": "layout_65_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$30,815.00",
+          "Applicant": "Drew Patel",
+          "File": "AL-3165",
+          "VIN": "2ABCD57F8KX308255"
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $30,815.00",
+          "Applicant Drew Patel",
+          "File AL-3165",
+          "VIN 2ABCD57F8KX308255",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3989
+    },
+    {
+      "index": 65,
+      "doc": 1,
+      "style": 10,
+      "effect": "blur",
+      "record": {
+        "source": "layout_65_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3165",
+          "Sale price": "$30,815.00",
+          "Applicant": "Drew Patel"
+        },
+        "scores": {
+          "File": 75.0,
+          "Sale price": 96.2,
+          "Applicant": 96.7
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3165",
+          "Vehicle identification number 2ABCD57F8KX308255",
+          "Sale price $30,815.00",
+          "Applicant Drew Patel",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3121,
+      "revised": {
+        "source": "layout_65_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3165",
+          "VIN": "2ABCDS57F8KX308255",
+          "Sale price": "$30,815.00",
+          "Applicant": "Drew Patel"
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3165",
+          "Vehicle identification number 2ABCDS57F8KX308255",
+          "Sale price $30,815.00",
+          "Applicant Drew Patel",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3662
+    },
+    {
+      "index": 65,
+      "doc": 2,
+      "style": 11,
+      "effect": "noise",
+      "record": {
+        "source": "layout_65_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Drew Patel",
+          "Policy": "PC-50065. |",
+          "File": "AL-3165"
+        },
+        "scores": {
+          "Applicant": 95.0,
+          "Policy": 63.4,
+          "File": 92.6
+        },
+        "raw": [
+          "Insurance certificate |",
+          "Applicant Drew Patel",
+          "Policy PC-50065. |",
+          "File AL-3165",
+          "Vehicle ID number 2ABCD57F8KX308255",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY :"
+        ]
+      },
+      "seconds": 0.4272,
+      "revised": {
+        "source": "layout_65_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Drew Patel",
+          "Policy": "PC-50065",
+          "File": "AL-3165",
+          "VIN": "2ABCD57F8KX308255"
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Drew Patel",
+          "Policy PC-50065",
+          "File AL-3165",
+          "Vehicle ID number 2ABCD57F8KX308255",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3849
+    },
+    {
+      "index": 66,
+      "doc": 0,
+      "style": 9,
+      "effect": "blur",
+      "record": {
+        "source": "layout_66_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$30,966.00",
+          "Applicant": "Kelly Wu",
+          "File": "AL-3166",
+          "VIN": "2ABCD57F8KX308382"
+        },
+        "scores": {
+          "Sale price": 91.4,
+          "Applicant": 96.1,
+          "File": 91.4,
+          "VIN": 83.6
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $30,966.00",
+          "Applicant Kelly Wu",
+          "File AL-3166",
+          "VIN 2ABCD57F8KX308382",
+          "FICTIONAL SAMPLE FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.2863,
+      "revised": {
+        "source": "layout_66_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$30,966.00",
+          "Applicant": "Kelly Wu",
+          "File": "AL-3166",
+          "VIN": "2ABCD57F8KX308382"
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $30,966.00",
+          "Applicant Kelly Wu",
+          "File AL-3166",
+          "VIN 2ABCD57F8KX308382",
+          "FICTIONAL SAMPLE FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3425
+    },
+    {
+      "index": 66,
+      "doc": 1,
+      "style": 10,
+      "effect": "noise",
+      "record": {
+        "source": "layout_66_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "Applicant": "kelly Wu - - | | - |"
+        },
+        "scores": {
+          "Applicant": 0.0
+        },
+        "raw": [
+          "Bill of sale as = so \u2018",
+          "ste AL-3166 | . . .",
+          "; vehicle identification number 2ABCD57F8KX308382 ;",
+          ". sat price $30,966.00 ~ | . _ a",
+          "Applicant kelly Wu - - | | - |",
+          "\u201cthorn san von test ONLY - ."
+        ]
+      },
+      "seconds": 0.4339,
+      "revised": {
+        "source": "layout_66_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3166",
+          "VIN": "2ABCD57F8KX308382",
+          "Sale price": "$30,966.00",
+          "Applicant": "Kelly Wu"
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3166",
+          "Vehicle identification number 2ABCD57F8KX308382",
+          "Sale price $30,966.00",
+          "Applicant Kelly Wu",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.4275
+    },
+    {
+      "index": 66,
+      "doc": 2,
+      "style": 11,
+      "effect": "clean",
+      "record": {
+        "source": "layout_66_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Kelly Wu",
+          "Policy": "PC-50066",
+          "File": "AL-3166"
+        },
+        "scores": {
+          "Applicant": 95.6,
+          "Policy": 91.4,
+          "File": 92.4
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Kelly Wu",
+          "Policy PC-50066",
+          "File AL-3166",
+          "Vehicle ID number 2ABCD57F8KX308385",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3508,
+      "revised": {
+        "source": "layout_66_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Kelly Wu",
+          "Policy": "PC-50066",
+          "File": "AL-3166",
+          "VIN": "2ABCD57F8KX308385"
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Kelly Wu",
+          "Policy PC-50066",
+          "File AL-3166",
+          "Vehicle ID number 2ABCD57F8KX308385",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3424
+    },
+    {
+      "index": 67,
+      "doc": 0,
+      "style": 9,
+      "effect": "noise",
+      "record": {
+        "source": "layout_67_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$31,117.00",
+          "Applicant": "Quinn Reed",
+          "File": "AL-3167 |",
+          "VIN": "2ABCD57F8KX308509"
+        },
+        "scores": {
+          "Sale price": 96.1,
+          "Applicant": 84.7,
+          "File": 7.9,
+          "VIN": 85.1
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $31,117.00",
+          "Applicant Quinn Reed",
+          "File AL-3167 |",
+          "VIN 2ABCD57F8KX308509",
+          "FICTIONAL SAMPLE: / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3403,
+      "revised": {
+        "source": "layout_67_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$31,117.00",
+          "Applicant": "Quinn Reed",
+          "File": "AL-3167",
+          "VIN": "2ABCD57F8KX308509"
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $31,117.00",
+          "Applicant Quinn Reed",
+          "File AL-3167",
+          "VIN 2ABCD57F8KX308509",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3898
+    },
+    {
+      "index": 67,
+      "doc": 1,
+      "style": 10,
+      "effect": "clean",
+      "record": {
+        "source": "layout_67_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3167",
+          "Sale price": "$31,117.00",
+          "Applicant": "Quinn Reed"
+        },
+        "scores": {
+          "File": 83.3,
+          "Sale price": 96.7,
+          "Applicant": 96.3
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3167",
+          "Vehicle identification number 2ABCD57F8KX308509",
+          "Sale price $31,117.00",
+          "Applicant Quinn Reed",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3634,
+      "revised": {
+        "source": "layout_67_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3167",
+          "VIN": "2ABCD57F8KX308509",
+          "Sale price": "$31,117.00",
+          "Applicant": "Quinn Reed"
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3167",
+          "Vehicle identification number 2ABCD57F8KX308509",
+          "Sale price $31,117.00",
+          "Applicant Quinn Reed",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3453
+    },
+    {
+      "index": 67,
+      "doc": 2,
+      "style": 11,
+      "effect": "tilt",
+      "record": {
+        "source": "layout_67_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Quinn Reed",
+          "Policy": "PC-50067",
+          "File": "AL-3167"
+        },
+        "scores": {
+          "Applicant": 95.8,
+          "Policy": 78.0,
+          "File": 92.0
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Quinn Reed",
+          "Policy PC-50067",
+          "File AL-3167",
+          "Vehicle ID number 2ABCD57F8KX308509",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3451,
+      "revised": {
+        "source": "layout_67_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Quinn Reed",
+          "Policy": "PC-50067",
+          "File": "AL-3167",
+          "VIN": "2ABCD57F8KX308509"
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Quinn Reed",
+          "Policy PC-50067",
+          "File AL-3167",
+          "Vehicle ID number 2ABCD57F8KX308509",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3675
+    },
+    {
+      "index": 68,
+      "doc": 0,
+      "style": 9,
+      "effect": "clean",
+      "record": {
+        "source": "layout_68_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$31,268.00",
+          "Applicant": "Riley Nash",
+          "File": "AL-3168",
+          "VIN": "2ABCD57F8KX308636"
+        },
+        "scores": {
+          "Sale price": 96.1,
+          "Applicant": 94.9,
+          "File": 92.2,
+          "VIN": 83.3
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $31,268.00",
+          "Applicant Riley Nash",
+          "File AL-3168",
+          "VIN 2ABCD57F8KX308636",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3161,
+      "revised": {
+        "source": "layout_68_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$31,268.00",
+          "Applicant": "Riley Nash",
+          "File": "AL-3168",
+          "VIN": "2ABCD57F8KX308636"
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $31,268.00",
+          "Applicant Riley Nash",
+          "File AL-3168",
+          "VIN 2ABCD57F8KX308636",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.331
+    },
+    {
+      "index": 68,
+      "doc": 1,
+      "style": 10,
+      "effect": "tilt",
+      "record": {
+        "source": "layout_68_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3168",
+          "Sale price": "$31,268.00",
+          "Applicant": "Riley Nash"
+        },
+        "scores": {
+          "File": 86.4,
+          "Sale price": 96.3,
+          "Applicant": 96.3
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3168",
+          "Vehicle identification number 2ABCD57F8KX308636",
+          "Sale price $31,268.00",
+          "Applicant Riley Nash",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3815,
+      "revised": {
+        "source": "layout_68_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3168",
+          "VIN": "2ABCD57F8KX308636",
+          "Sale price": "$31,268.00",
+          "Applicant": "Riley Nash"
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3168",
+          "Vehicle identification number 2ABCD57F 8KX308636",
+          "Sale price $31,268.00",
+          "Applicant Riley Nash",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3926
+    },
+    {
+      "index": 68,
+      "doc": 2,
+      "style": 11,
+      "effect": "blur",
+      "record": {
+        "source": "layout_68_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Riley Nash",
+          "Policy": "PC-50068",
+          "File": "AL-3168"
+        },
+        "scores": {
+          "Applicant": 83.4,
+          "Policy": 69.2,
+          "File": 90.7
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Riley Nash",
+          "Policy PC-50068",
+          "File AL-3168",
+          "Vehicle ID number 2ABCDS57F8KX308639",
+          "FICTIONAL SAMPLE FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3612,
+      "revised": {
+        "source": "layout_68_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Riley Nash",
+          "Policy": "PC-50068",
+          "File": "AL-3168",
+          "VIN": "2ABCDS5S7F8KX308639"
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Riley Nash",
+          "Policy PC-50068",
+          "File AL-3168",
+          "Vehicle ID number 2ABCDS5S7F8KX308639",
+          "FICTIONAL SAMPLE FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3513
+    },
+    {
+      "index": 69,
+      "doc": 0,
+      "style": 9,
+      "effect": "tilt",
+      "record": {
+        "source": "layout_69_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$31,419.00",
+          "Applicant": "Jules Green",
+          "File": "AL-3169",
+          "VIN": "2ABCD57F8KX308763"
+        },
+        "scores": {
+          "Sale price": 94.6,
+          "Applicant": 95.1,
+          "File": 90.4,
+          "VIN": 83.7
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $31,419.00",
+          "Applicant Jules Green",
+          "File AL-3169",
+          "VIN 2ABCD57F8KX308763",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.374,
+      "revised": {
+        "source": "layout_69_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$31,419.00",
+          "Applicant": "Jules Green",
+          "File": "AL-3169",
+          "VIN": "2ABCD57F8KX308763"
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $31,419.00",
+          "Applicant Jules Green",
+          "File AL-3169",
+          "VIN 2ABCD57F8KX308763",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3609
+    },
+    {
+      "index": 69,
+      "doc": 1,
+      "style": 10,
+      "effect": "blur",
+      "record": {
+        "source": "layout_69_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3169",
+          "Sale price": "$31,419.00",
+          "Applicant": "Jules Green"
+        },
+        "scores": {
+          "File": 74.2,
+          "Sale price": 96.3,
+          "Applicant": 96.1
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3169",
+          "Vehicle identification number 2ABCD57F8KX308763",
+          "Sale price $31,419.00",
+          "Applicant Jules Green",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3739,
+      "revised": {
+        "source": "layout_69_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3169",
+          "VIN": "2ABCD57F8KX308763",
+          "Sale price": "$31,419.00",
+          "Applicant": "Jules Green"
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3169",
+          "Vehicle identification number 2ABCD57F8KX308763",
+          "Sale price $31,419.00",
+          "Applicant Jules Green",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.378
+    },
+    {
+      "index": 69,
+      "doc": 2,
+      "style": 11,
+      "effect": "noise",
+      "record": {
+        "source": "layout_69_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": ". Jules Green",
+          "Policy": "PC-50069 | |",
+          "File": "AL-3169 ."
+        },
+        "scores": {
+          "Applicant": 72.6,
+          "Policy": 62.3,
+          "File": 5.3
+        },
+        "raw": [
+          "| Insurance certificate",
+          "Applicant . Jules Green",
+          "Policy PC-50069 | |",
+          "File AL-3169 .",
+          "Vehicle ID number 2ABCD57F8KX308763 |",
+          "FICTIONAL soupte /. FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3748,
+      "revised": {
+        "source": "layout_69_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Jules Green",
+          "Policy": "PC-50069",
+          "File": "AL-3169",
+          "VIN": "2ABCD57F8KX308763"
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Jules Green",
+          "Policy PC-50069",
+          "File AL-3169",
+          "Vehicle ID number 2ABCD57F8KX308763",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3347
+    },
+    {
+      "index": 70,
+      "doc": 0,
+      "style": 9,
+      "effect": "blur",
+      "record": {
+        "source": "layout_70_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$31,570.00",
+          "Applicant": "Alex Kim",
+          "File": "AL-3170",
+          "VIN": "2ABCD57F8KX308890"
+        },
+        "scores": {
+          "Sale price": 96.3,
+          "Applicant": 95.2,
+          "File": 90.3,
+          "VIN": 87.9
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $31,570.00",
+          "Applicant Alex Kim",
+          "File AL-3170",
+          "VIN 2ABCD57F8KX308890",
+          "FICTIONAL SAMPLE FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3254,
+      "revised": {
+        "source": "layout_70_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$31,570.00",
+          "Applicant": "Alex Kim",
+          "File": "AL-3170",
+          "VIN": "2ABCD57F8KX308890"
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $31,570.00",
+          "Applicant Alex Kim",
+          "File AL-3170",
+          "VIN 2ABCD57F8KX308890",
+          "FICTIONAL SAMPLE FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.312
+    },
+    {
+      "index": 70,
+      "doc": 1,
+      "style": 10,
+      "effect": "noise",
+      "record": {
+        "source": "layout_70_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "Applicant": "ates Kim | | : - -"
+        },
+        "scores": {
+          "Applicant": 0.0
+        },
+        "raw": [
+          "Bill of sale | | | | :",
+          "ils \u201c-AL-3170 . .",
+          "Vehicle identification number 2ABCD57F8KX3088 90 7",
+          ". \u2018Sale veige ea e96 eb .",
+          "Applicant ates Kim | | : - -",
+          "sevens eget FOR TESTING sy a"
+        ]
+      },
+      "seconds": 0.3289,
+      "revised": {
+        "source": "layout_70_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3170",
+          "VIN": "2ABCD57F8KX308890",
+          "Sale price": "$31,570.00",
+          "Applicant": "Alex Kim"
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3170",
+          "Vehicle identification number 2ABCD57F8KX308890",
+          "Sale price $31,570.00",
+          "Applicant Alex Kim",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3809
+    },
+    {
+      "index": 70,
+      "doc": 2,
+      "style": 11,
+      "effect": "clean",
+      "record": {
+        "source": "layout_70_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Alex Kim",
+          "Policy": "PC-50070",
+          "File": "AL-3170"
+        },
+        "scores": {
+          "Applicant": 95.9,
+          "Policy": 91.6,
+          "File": 92.4
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Alex Kim",
+          "Policy PC-50070",
+          "File AL-3170",
+          "Vehicle ID number 2ABCD57F8KX308893",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3072,
+      "revised": {
+        "source": "layout_70_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Alex Kim",
+          "Policy": "PC-50070",
+          "File": "AL-3170",
+          "VIN": "2ABCD57F8KX308893"
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Alex Kim",
+          "Policy PC-50070",
+          "File AL-3170",
+          "Vehicle ID number 2ABCD57F8KX308893",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3425
+    },
+    {
+      "index": 71,
+      "doc": 0,
+      "style": 9,
+      "effect": "noise",
+      "record": {
+        "source": "layout_71_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$31,721.00",
+          "Applicant": "Blair Cole",
+          "File": "AL-3171",
+          "VIN": "2ABCD57F8KX309017"
+        },
+        "scores": {
+          "Sale price": 89.1,
+          "Applicant": 91.2,
+          "File": 91.4,
+          "VIN": 77.6
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $31,721.00",
+          "Applicant Blair Cole",
+          "File AL-3171",
+          "VIN 2ABCD57F8KX309017",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY ."
+        ]
+      },
+      "seconds": 0.33,
+      "revised": {
+        "source": "layout_71_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$31,721.00",
+          "Applicant": "Blair Cole",
+          "File": "AL-3171",
+          "VIN": "2ABCD57F8KX309017"
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $31,721.00",
+          "Applicant Blair Cole",
+          "File AL-3171",
+          "VIN 2ABCD57F8KX309017",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.2992
+    },
+    {
+      "index": 71,
+      "doc": 1,
+      "style": 10,
+      "effect": "clean",
+      "record": {
+        "source": "layout_71_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3171",
+          "Sale price": "$31,721.00",
+          "Applicant": "Blair Cole"
+        },
+        "scores": {
+          "File": 87.7,
+          "Sale price": 96.2,
+          "Applicant": 96.4
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3171",
+          "Vehicle identification number 2ABCD57F8KX309017",
+          "Sale price $31,721.00",
+          "Applicant Blair Cole",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3161,
+      "revised": {
+        "source": "layout_71_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3171",
+          "VIN": "2ABCD57F8KX309017",
+          "Sale price": "$31,721.00",
+          "Applicant": "Blair Cole"
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3171",
+          "Vehicle identification number 2ABCD57F8KX309017",
+          "Sale price $31,721.00",
+          "Applicant Blair Cole",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.391
+    },
+    {
+      "index": 71,
+      "doc": 2,
+      "style": 11,
+      "effect": "tilt",
+      "record": {
+        "source": "layout_71_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Blair Cole",
+          "Policy": "PC-50071",
+          "File": "AL-3171"
+        },
+        "scores": {
+          "Applicant": 90.2,
+          "Policy": 92.4,
+          "File": 92.4
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Blair Cole",
+          "Policy PC-50071",
+          "File AL-3171",
+          "Vehicle ID number 2ABCD57F8KX309017",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3362,
+      "revised": {
+        "source": "layout_71_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Blair Cole",
+          "Policy": "PC-50071",
+          "File": "AL-3171",
+          "VIN": "2ABCD57F8KX309017"
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Blair Cole",
+          "Policy PC-50071",
+          "File AL-3171",
+          "Vehicle ID number 2ABCD57F8KX309017",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3445
+    },
+    {
+      "index": 72,
+      "doc": 0,
+      "style": 9,
+      "effect": "clean",
+      "record": {
+        "source": "layout_72_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$31,872.00",
+          "Applicant": "Avery Park",
+          "File": "AL-3172",
+          "VIN": "2ABCD57F8KX309144"
+        },
+        "scores": {
+          "Sale price": 96.2,
+          "Applicant": 95.5,
+          "File": 89.8,
+          "VIN": 87.9
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $31,872.00",
+          "Applicant Avery Park",
+          "File AL-3172",
+          "VIN 2ABCD57F8KX309144",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3168,
+      "revised": {
+        "source": "layout_72_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$31,872.00",
+          "Applicant": "Avery Park",
+          "File": "AL-3172",
+          "VIN": "2ABCD57F8KX309144"
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $31,872.00",
+          "Applicant Avery Park",
+          "File AL-3172",
+          "VIN 2ABCD57F8KX309144",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3339
+    },
+    {
+      "index": 72,
+      "doc": 1,
+      "style": 10,
+      "effect": "tilt",
+      "record": {
+        "source": "layout_72_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3172",
+          "Sale price": "$31,872.00",
+          "Applicant": "Avery Park"
+        },
+        "scores": {
+          "File": 88.9,
+          "Sale price": 96.8,
+          "Applicant": 96.3
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3172",
+          "Vehicle identification number 2ABCD57F8KX309144",
+          "Sale price $31,872.00",
+          "Applicant Avery Park",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3459,
+      "revised": {
+        "source": "layout_72_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3172",
+          "VIN": "2ABCD57F8KX309144",
+          "Sale price": "$31,872.00",
+          "Applicant": "Avery Park"
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3172",
+          "Vehicle identification number 2ABCD57F8KX309144",
+          "Sale price $31,872.00",
+          "Applicant Avery Park",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.4067
+    },
+    {
+      "index": 72,
+      "doc": 2,
+      "style": 11,
+      "effect": "blur",
+      "record": {
+        "source": "layout_72_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Avery Park",
+          "Policy": "PC-50072",
+          "File": "AL-3172"
+        },
+        "scores": {
+          "Applicant": 74.6,
+          "Policy": 73.6,
+          "File": 91.1
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Avery Park",
+          "Policy PC-50072",
+          "File AL-3172",
+          "Vehicle ID number 2ABCDS57F8KX309147",
+          "FICTIONAL SAMPLE FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3092,
+      "revised": {
+        "source": "layout_72_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Avery Park",
+          "Policy": "PC-5S0072",
+          "File": "AL-3172",
+          "VIN": "2ABCDS57F8KX309147"
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Avery Park",
+          "Policy PC-5S0072",
+          "File AL-3172",
+          "Vehicle ID number 2ABCDS57F8KX309147",
+          "FICTIONAL SAMPLE FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.4158
+    },
+    {
+      "index": 73,
+      "doc": 0,
+      "style": 9,
+      "effect": "tilt",
+      "record": {
+        "source": "layout_73_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$32,023.00",
+          "Applicant": "Jamie Lee",
+          "File": "AL-3173",
+          "VIN": "2ABCD57F8KX309271"
+        },
+        "scores": {
+          "Sale price": 90.9,
+          "Applicant": 96.0,
+          "File": 86.3,
+          "VIN": 77.1
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $32,023.00",
+          "Applicant Jamie Lee",
+          "File AL-3173",
+          "VIN 2ABCD57F8KX309271",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3753,
+      "revised": {
+        "source": "layout_73_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$32,023.00",
+          "Applicant": "Jamie Lee",
+          "File": "AL-3173",
+          "VIN": "2ABCD57F8KX309271"
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $32,023.00",
+          "Applicant Jamie Lee",
+          "File AL-3173",
+          "VIN 2ABCD57F8KX309271",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3165
+    },
+    {
+      "index": 73,
+      "doc": 1,
+      "style": 10,
+      "effect": "blur",
+      "record": {
+        "source": "layout_73_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3173",
+          "Sale price": "$32,023.00",
+          "Applicant": "Jamie Lee"
+        },
+        "scores": {
+          "File": 87.2,
+          "Sale price": 96.1,
+          "Applicant": 96.1
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3173",
+          "Vehicle identification number 2ABCD57F8KX309271",
+          "Sale price $32,023.00",
+          "Applicant Jamie Lee",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3247,
+      "revised": {
+        "source": "layout_73_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3173",
+          "VIN": "2ABCD57F8KX309271",
+          "Sale price": "$32,023.00",
+          "Applicant": "Jamie Lee"
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3173",
+          "Vehicle identification number 2ABCD57F8KX309271",
+          "Sale price $32,023.00",
+          "Applicant Jamie Lee",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3632
+    },
+    {
+      "index": 73,
+      "doc": 2,
+      "style": 11,
+      "effect": "noise",
+      "record": {
+        "source": "layout_73_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Jamie Lee",
+          "Policy": "PC-50073",
+          "File": "AL-3173"
+        },
+        "scores": {
+          "Applicant": 96.5,
+          "Policy": 84.2,
+          "File": 65.4
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Jamie Lee",
+          "Policy PC-50073",
+          "File AL-3173",
+          "| Vehicle ID number 2ABCD57F8KX309271",
+          "FICTIONAL SAMPLE :/ FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3763,
+      "revised": {
+        "source": "layout_73_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Jamie Lee",
+          "Policy": "PC-50073",
+          "File": "AL-3173",
+          "VIN": "2ABCD57F8KX309271"
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Jamie Lee",
+          "Policy PC-50073",
+          "File AL-3173",
+          "Vehicle ID number 2ABCD57F8KX309271",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3226
+    },
+    {
+      "index": 74,
+      "doc": 0,
+      "style": 9,
+      "effect": "blur",
+      "record": {
+        "source": "layout_74_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$32,174.00",
+          "Applicant": "Evan Hall",
+          "File": "AL-3174",
+          "VIN": "2ABCD57F8KX309398"
+        },
+        "scores": {
+          "Sale price": 96.1,
+          "Applicant": 93.9,
+          "File": 91.3,
+          "VIN": 86.7
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $32,174.00",
+          "Applicant Evan Hall",
+          "File AL-3174",
+          "VIN 2ABCD57F8KX309398",
+          "FICTIONAL SAMPLE FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3458,
+      "revised": {
+        "source": "layout_74_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$32,174.00",
+          "Applicant": "Evan Hall",
+          "File": "AL-3174",
+          "VIN": "2ABCD57F8KX309398"
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $32,174.00",
+          "Applicant Evan Hall",
+          "File AL-3174",
+          "VIN 2ABCD57F8KX309398",
+          "FICTIONAL SAMPLE FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3231
+    },
+    {
+      "index": 74,
+      "doc": 1,
+      "style": 10,
+      "effect": "noise",
+      "record": {
+        "source": "layout_74_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "aAL-3174 a | . | 7 -",
+          "Sale price": "| js, 11d. | : :",
+          "Applicant": "nvan Hall | |"
+        },
+        "scores": {
+          "File": 0.0,
+          "Sale price": 0.0,
+          "Applicant": 0.0
+        },
+        "raw": [
+          "- Bill of sale a",
+          "File  aAL-3174 a | . | 7 -",
+          "vanide identification number 2ABCD57F8KX309398 |",
+          "sale price | js, 11d. | : :",
+          "Applicant nvan Hall | |",
+          "_ FICTIONAL SAMPLE /, FOR TESTING ONLY . | : _"
+        ]
+      },
+      "seconds": 0.3481,
+      "revised": {
+        "source": "layout_74_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3174",
+          "VIN": "2ABCD57F8KX309398",
+          "Sale price": "$32,174.00",
+          "Applicant": "Evan Hall"
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3174",
+          "Vehicle identification number 2ABCD57F8KX309398",
+          "Sale price $32,174.00",
+          "Applicant Evan Hall",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.362
+    },
+    {
+      "index": 74,
+      "doc": 2,
+      "style": 11,
+      "effect": "clean",
+      "record": {
+        "source": "layout_74_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Evan Hall",
+          "Policy": "PC-50074",
+          "File": "AL-3174"
+        },
+        "scores": {
+          "Applicant": 95.7,
+          "Policy": 91.6,
+          "File": 92.1
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Evan Hall",
+          "Policy PC-50074",
+          "File AL-3174",
+          "Vehicle ID number 2ABCD57F8KX309391",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.2852,
+      "revised": {
+        "source": "layout_74_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Evan Hall",
+          "Policy": "PC-50074",
+          "File": "AL-3174",
+          "VIN": "2ABCD57F8KX309391"
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Evan Hall",
+          "Policy PC-50074",
+          "File AL-3174",
+          "Vehicle ID number 2ABCD57F8KX309391",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3341
+    },
+    {
+      "index": 75,
+      "doc": 0,
+      "style": 9,
+      "effect": "noise",
+      "record": {
+        "source": "layout_75_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$32,325.00",
+          "Applicant": "Morgan Fox",
+          "File": "AL-3175"
+        },
+        "scores": {
+          "Sale price": 95.8,
+          "Applicant": 92.6,
+          "File": 85.9
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $32,325.00",
+          "Applicant Morgan Fox",
+          "File AL-3175",
+          "VIN. 2ABCD57F8KX309525",
+          "; FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3254,
+      "revised": {
+        "source": "layout_75_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$32,325.00",
+          "Applicant": "Morgan Fox",
+          "File": "AL-3175",
+          "VIN": "2ABCD57F8KX309525"
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $32,325.00",
+          "Applicant Morgan Fox",
+          "File AL-3175",
+          "VIN 2ABCD57F8KX309525",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.4082
+    },
+    {
+      "index": 75,
+      "doc": 1,
+      "style": 10,
+      "effect": "clean",
+      "record": {
+        "source": "layout_75_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3175",
+          "Sale price": "$32,325.00",
+          "Applicant": "Morgan Fox"
+        },
+        "scores": {
+          "File": 87.2,
+          "Sale price": 96.6,
+          "Applicant": 96.6
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3175",
+          "Vehicle identification number 2ABCD57F8KX309525",
+          "Sale price $32,325.00",
+          "Applicant Morgan Fox",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.2788,
+      "revised": {
+        "source": "layout_75_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3175",
+          "VIN": "2ABCD57F8KX309525",
+          "Sale price": "$32,325.00",
+          "Applicant": "Morgan Fox"
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3175",
+          "Vehicle identification number 2ABCD57F8KX309525",
+          "Sale price $32,325.00",
+          "Applicant Morgan Fox",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.401
+    },
+    {
+      "index": 75,
+      "doc": 2,
+      "style": 11,
+      "effect": "tilt",
+      "record": {
+        "source": "layout_75_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Morgan Fox",
+          "Policy": "PC-50075",
+          "File": "AL-3175"
+        },
+        "scores": {
+          "Applicant": 96.0,
+          "Policy": 91.4,
+          "File": 90.4
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Morgan Fox",
+          "Policy PC-50075",
+          "File AL-3175",
+          "Vehicle ID number 2ABCD57F8KX309525",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.342,
+      "revised": {
+        "source": "layout_75_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Morgan Fox",
+          "Policy": "PC-50075",
+          "File": "AL-3175",
+          "VIN": "2ABCD57F8KX309525"
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Morgan Fox",
+          "Policy PC-50075",
+          "File AL-3175",
+          "Vehicle ID number 2ABCD57F8KX309525",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3812
+    },
+    {
+      "index": 76,
+      "doc": 0,
+      "style": 9,
+      "effect": "clean",
+      "record": {
+        "source": "layout_76_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$32,476.00",
+          "Applicant": "Robin Diaz",
+          "File": "AL-3176",
+          "VIN": "2ABCD57F8KX309652"
+        },
+        "scores": {
+          "Sale price": 96.0,
+          "Applicant": 95.8,
+          "File": 91.8,
+          "VIN": 87.1
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $32,476.00",
+          "Applicant Robin Diaz",
+          "File AL-3176",
+          "VIN 2ABCD57F8KX309652",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3429,
+      "revised": {
+        "source": "layout_76_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$32,476.00",
+          "Applicant": "Robin Diaz",
+          "File": "AL-3176",
+          "VIN": "2ABCD57F8KX309652"
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $32,476.00",
+          "Applicant Robin Diaz",
+          "File AL-3176",
+          "VIN 2ABCD57F8KX309652",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3639
+    },
+    {
+      "index": 76,
+      "doc": 1,
+      "style": 10,
+      "effect": "tilt",
+      "record": {
+        "source": "layout_76_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3176",
+          "Sale price": "$32,476.00",
+          "Applicant": "Robin Diaz"
+        },
+        "scores": {
+          "File": 81.9,
+          "Sale price": 96.3,
+          "Applicant": 96.1
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3176",
+          "Vehicle identification number 2ABCD57F8KX309652",
+          "Sale price $32,476.00",
+          "Applicant Robin Diaz",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.283,
+      "revised": {
+        "source": "layout_76_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3176",
+          "VIN": "2ABCD57F8KX309652",
+          "Sale price": "$32,476.00",
+          "Applicant": "Robin Diaz"
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3176",
+          "Vehicle identification number 2ABCD57F8KX309652",
+          "Sale price $32,476.00",
+          "Applicant Robin Diaz",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3319
+    },
+    {
+      "index": 76,
+      "doc": 2,
+      "style": 11,
+      "effect": "blur",
+      "record": {
+        "source": "layout_76_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Robin Diaz",
+          "Policy": "PC-50076",
+          "File": "AL-3176"
+        },
+        "scores": {
+          "Applicant": 88.5,
+          "Policy": 76.5,
+          "File": 91.0
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Robin Diaz",
+          "Policy PC-50076",
+          "File AL-3176",
+          "Vehicle ID number 2ABCDS5S7F8KX309655",
+          "FICTIONAL SAMPLE FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3501,
+      "revised": {
+        "source": "layout_76_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Robin Diaz",
+          "Policy": "PC-50076",
+          "File": "AL-3176",
+          "VIN": "2ABCDS7F8KX309655"
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Robin Diaz",
+          "Policy PC-50076",
+          "File AL-3176",
+          "Vehicle ID number 2ABCDS7F8KX309655",
+          "FICTIONAL SAMPLE FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3672
+    },
+    {
+      "index": 77,
+      "doc": 0,
+      "style": 9,
+      "effect": "tilt",
+      "record": {
+        "source": "layout_77_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$32,627.00",
+          "Applicant": "Drew Patel",
+          "File": "AL-3177",
+          "VIN": "2ABCD57F8KX309779"
+        },
+        "scores": {
+          "Sale price": 92.9,
+          "Applicant": 96.6,
+          "File": 84.5,
+          "VIN": 78.5
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $32,627.00",
+          "Applicant Drew Patel",
+          "File AL-3177",
+          "VIN 2ABCD57F8KX309779",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3305,
+      "revised": {
+        "source": "layout_77_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$32,627.00",
+          "Applicant": "Drew Patel",
+          "File": "AL-3177",
+          "VIN": "2ABCD57F8KX309779"
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $32,627.00",
+          "Applicant Drew Patel",
+          "File AL-3177",
+          "VIN 2ABCD57F8KX309779",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3193
+    },
+    {
+      "index": 77,
+      "doc": 1,
+      "style": 10,
+      "effect": "blur",
+      "record": {
+        "source": "layout_77_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3177",
+          "Sale price": "$32,627.00",
+          "Applicant": "Drew Patel"
+        },
+        "scores": {
+          "File": 87.6,
+          "Sale price": 95.7,
+          "Applicant": 96.7
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3177",
+          "Vehicle identification number 2ABCD57F8KX309779",
+          "Sale price $32,627.00",
+          "Applicant Drew Patel",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3554,
+      "revised": {
+        "source": "layout_77_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3177",
+          "VIN": "2ABCD57F8KX309779",
+          "Sale price": "$32,627.00",
+          "Applicant": "Drew Patel"
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3177",
+          "Vehicle identification number 2ABCD57F8KX309779",
+          "Sale price $32,627.00",
+          "Applicant Drew Patel",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3916
+    },
+    {
+      "index": 77,
+      "doc": 2,
+      "style": 11,
+      "effect": "noise",
+      "record": {
+        "source": "layout_77_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Drew Patel",
+          "Policy": "_PC-50077",
+          "File": "AL-3177"
+        },
+        "scores": {
+          "Applicant": 93.7,
+          "Policy": 43.2,
+          "File": 76.4
+        },
+        "raw": [
+          "Insurance certificate |",
+          "Applicant Drew Patel",
+          "Policy _PC-50077",
+          "File AL-3177",
+          "Vehicle ID number 2ABCDS7F8KX309779 |",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.2919,
+      "revised": {
+        "source": "layout_77_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Drew Patel",
+          "Policy": "PC-50077",
+          "File": "AL-3177",
+          "VIN": "2ABCD57F8KX309779"
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Drew Patel",
+          "Policy PC-50077",
+          "File AL-3177",
+          "Vehicle ID number 2ABCD57F8KX309779",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.4019
+    },
+    {
+      "index": 78,
+      "doc": 0,
+      "style": 9,
+      "effect": "blur",
+      "record": {
+        "source": "layout_78_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$32,778.00",
+          "Applicant": "Kelly Wu",
+          "File": "AL-3178",
+          "VIN": "2ABCD57F8KX309906"
+        },
+        "scores": {
+          "Sale price": 93.5,
+          "Applicant": 96.1,
+          "File": 91.0,
+          "VIN": 86.2
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $32,778.00",
+          "Applicant Kelly Wu",
+          "File AL-3178",
+          "VIN 2ABCD57F8KX309906",
+          "FICTIONAL SAMPLE FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3319,
+      "revised": {
+        "source": "layout_78_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$32,778.00",
+          "Applicant": "Kelly Wu",
+          "File": "AL-3178",
+          "VIN": "2ABCD57F8KX309906"
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $32,778.00",
+          "Applicant Kelly Wu",
+          "File AL-3178",
+          "VIN 2ABCD57F8KX309906",
+          "FICTIONAL SAMPLE FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3549
+    },
+    {
+      "index": 78,
+      "doc": 1,
+      "style": 10,
+      "effect": "noise",
+      "record": {
+        "source": "layout_78_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "aL-3t78 . | a",
+          "Sale price": "$32,778.00 | ee"
+        },
+        "scores": {
+          "File": 0.0,
+          "Sale price": 16.4
+        },
+        "raw": [
+          "_ Bill of sale ns, -",
+          "File aL-3t78 . | a",
+          "vonicia \u2018aanttioevion number dance isilxs09906 | |",
+          "Sale price $32,778.00 | ee",
+          "aoptieaie Kelly Wu . | ; a",
+          "FICTIONAL SAMPLE. / FOR TESTING no : | o, | |"
+        ]
+      },
+      "seconds": 0.361,
+      "revised": {
+        "source": "layout_78_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3178",
+          "VIN": "2ABCD57F8KX309906",
+          "Sale price": "$32,778.00",
+          "Applicant": "Kelly Wu"
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3178",
+          "Vehicle identification number 2ABCD57F8KX309906",
+          "Sale price $32,778.00",
+          "Applicant Kelly Wu",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3611
+    },
+    {
+      "index": 78,
+      "doc": 2,
+      "style": 11,
+      "effect": "clean",
+      "record": {
+        "source": "layout_78_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Kelly Wu",
+          "Policy": "PC-50078",
+          "File": "AL-3178"
+        },
+        "scores": {
+          "Applicant": 95.6,
+          "Policy": 91.3,
+          "File": 91.7
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Kelly Wu",
+          "Policy PC-50078",
+          "File AL-3178",
+          "Vehicle ID number 2ABCD57F8KX309909",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3432,
+      "revised": {
+        "source": "layout_78_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Kelly Wu",
+          "Policy": "PC-50078",
+          "File": "AL-3178",
+          "VIN": "2ABCD57F8KX309909"
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Kelly Wu",
+          "Policy PC-50078",
+          "File AL-3178",
+          "Vehicle ID number 2ABCD57F8KX309909",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.283
+    },
+    {
+      "index": 79,
+      "doc": 0,
+      "style": 9,
+      "effect": "noise",
+      "record": {
+        "source": "layout_79_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$32,929.00",
+          "File": "AL-3179",
+          "VIN": "2ABCD57F8KX310033"
+        },
+        "scores": {
+          "Sale price": 96.2,
+          "File": 89.1,
+          "VIN": 77.1
+        },
+        "raw": [
+          "Loan agreement .",
+          "Sale price $32,929.00",
+          "Applicant. Quinn Reed",
+          "File AL-3179",
+          "VIN 2ABCD57F8KX310033",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3406,
+      "revised": {
+        "source": "layout_79_0.pdf",
+        "kind": "Loan agreement",
+        "fields": {
+          "Sale price": "$32,929.00",
+          "Applicant": "Quinn Reed",
+          "File": "AL-3179",
+          "VIN": "2ABCD57F8KX310033"
+        },
+        "raw": [
+          "Loan agreement",
+          "Sale price $32,929.00",
+          "Applicant Quinn Reed",
+          "File AL-3179",
+          "VIN 2ABCD57F8KX310033",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3609
+    },
+    {
+      "index": 79,
+      "doc": 1,
+      "style": 10,
+      "effect": "clean",
+      "record": {
+        "source": "layout_79_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3179",
+          "Sale price": "$32,929.00",
+          "Applicant": "Quinn Reed"
+        },
+        "scores": {
+          "File": 88.5,
+          "Sale price": 96.5,
+          "Applicant": 96.3
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3179",
+          "Vehicle identification number 2ABCD57F8KX310033",
+          "Sale price $32,929.00",
+          "Applicant Quinn Reed",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.3288,
+      "revised": {
+        "source": "layout_79_1.pdf",
+        "kind": "Bill of sale",
+        "fields": {
+          "File": "AL-3179",
+          "VIN": "2ABCD57F8KX310033",
+          "Sale price": "$32,929.00",
+          "Applicant": "Quinn Reed"
+        },
+        "raw": [
+          "Bill of sale",
+          "File AL-3179",
+          "Vehicle identification number 2ABCD57F8KX310033",
+          "Sale price $32,929.00",
+          "Applicant Quinn Reed",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3264
+    },
+    {
+      "index": 79,
+      "doc": 2,
+      "style": 11,
+      "effect": "tilt",
+      "record": {
+        "source": "layout_79_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Quinn Reed",
+          "Policy": "PC-50079",
+          "File": "AL-3179"
+        },
+        "scores": {
+          "Applicant": 95.8,
+          "Policy": 90.7,
+          "File": 91.7
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Quinn Reed",
+          "Policy PC-50079",
+          "File AL-3179",
+          "Vehicle ID number 2ABCD57F8KX310033",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "seconds": 0.2891,
+      "revised": {
+        "source": "layout_79_2.pdf",
+        "kind": "Insurance certificate",
+        "fields": {
+          "Applicant": "Quinn Reed",
+          "Policy": "PC-50079",
+          "File": "AL-3179",
+          "VIN": "2ABCD57F8KX310033"
+        },
+        "raw": [
+          "Insurance certificate",
+          "Applicant Quinn Reed",
+          "Policy PC-50079",
+          "File AL-3179",
+          "Vehicle ID number 2ABCD57F8KX310033",
+          "FICTIONAL SAMPLE / FOR TESTING ONLY"
+        ]
+      },
+      "updated_seconds": 0.3114
+    }
+  ]
+}

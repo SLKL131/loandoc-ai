@@ -75,10 +75,16 @@ def make_scan(i, j):
     dest.close()
     return (path, dpi)
 
-def read_scan(path):
+def read_scan(path, *, denoise=False):
     """Read one page with Tesseract, preserving raw lines and token scores."""
     with fitz.open(path) as doc:
         png = doc[0].get_pixmap(dpi=180).tobytes('png')
+    if denoise:
+        from PIL import Image, ImageFilter
+        output = io.BytesIO()
+        with Image.open(io.BytesIO(png)) as src:
+            src.convert('L').filter(ImageFilter.MedianFilter(3)).save(output,format='PNG')
+        png=output.getvalue()
     result = subprocess.run([tesseract_path(), 'stdin', 'stdout', '-l', 'eng', '--psm', '6', 'tsv'], input=png, capture_output=True, check=True, timeout=45, env=dict(os.environ, OMP_THREAD_LIMIT='1'))
     words = csv.DictReader(io.StringIO(result.stdout.decode()), delimiter='\t', quoting=csv.QUOTE_NONE)
     lines = {}

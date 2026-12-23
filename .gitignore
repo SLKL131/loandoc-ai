@@ -8,3 +8,8 @@ Thumbs.db
 demo/
 *.pdf
 Custom_Report.html
+
+.runtime/
+/run_results.json
+/fresh_results.json
+.ruff_cache/
