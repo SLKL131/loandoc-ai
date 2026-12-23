@@ -49,7 +49,7 @@ def labels(i, j):
     return fields
 
 
-def render(i, j, style, effect):
+def render(i, j, style, effect, *, override=None, destination=None, price_patch=False):
     order, font, x, step = STYLES[style]
     page = io.BytesIO()
     c = Canvas(page, pagesize=(600, 500), invariant=1)
@@ -57,7 +57,7 @@ def render(i, j, style, effect):
     c.setFont("Helvetica-Bold", 24)
     c.drawString(x, 435, TYPES[j])
     c.setFont(font, 16)
-    fields = list(labels(i, j).items())
+    fields = list((override or labels(i, j)).items())
     for row, idx in enumerate(order):
         name, value = fields[int(idx)]
         if name == "VIN":
@@ -69,6 +69,23 @@ def render(i, j, style, effect):
     with fitz.open(stream=page.getvalue(), filetype="pdf") as doc:
         pix = doc[0].get_pixmap(dpi=144, colorspace=fitz.csGRAY)
         image = Image.frombytes("L", (pix.width, pix.height), pix.samples)
+    if price_patch:
+        # Paste an edited price onto the raster before applying scan effects.
+        from PIL import ImageDraw, ImageFont
+
+        if j != 1 or style != 10:
+            raise ValueError("Price patch requires the benchmark bill layout")
+        y = 2 * (500 - 365 + order.index("3") * step)
+        left = 2 * x + round(13 * 16 * 0.6 * 2)
+        draw = ImageDraw.Draw(image)
+        draw.rectangle((left - 3, y - 30, left + 230, y + 9), fill=255)
+        draw.text(
+            (left, y),
+            "$39,999.00",
+            fill=42,
+            font=ImageFont.load_default(size=32),
+            anchor="ls",
+        )
     if effect == "tilt":
         image = image.rotate(1.8, Image.Resampling.BICUBIC, fillcolor=255)
     if effect == "blur":
@@ -82,7 +99,7 @@ def render(i, j, style, effect):
             )
     png = io.BytesIO()
     image.save(png, format="PNG")
-    path = OUT / f"layout_{i:02}_{j}.pdf"
+    path = destination or OUT / f"layout_{i:02}_{j}.pdf"
     with fitz.open() as out:
         p = out.new_page(width=600, height=500)
         p.insert_image(p.rect, stream=png.getvalue())

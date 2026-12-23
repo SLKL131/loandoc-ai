@@ -1,0 +1,1002 @@
+[
+  {
+    "index": 101,
+    "effect": "clean",
+    "prices": [
+      "$36,251.00",
+      "$36,251.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX312827",
+      "observed": "2ABCD57F8KX312827",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX312820",
+      "observed": "2ABCD57F8KX312820",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 101,
+    "effect": "tilt",
+    "prices": [
+      "$36,251.00",
+      "$36,251.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX312827",
+      "observed": "2ABCD57F8KX312827",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX312820",
+      "observed": "2ABCD57F8KX312820",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 101,
+    "effect": "blur",
+    "prices": [
+      "$36,251.00",
+      "$36,251.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX312827",
+      "observed": "2ABCDS57F8KX312827",
+      "route": "manual review",
+      "reason": "Missing or malformed VIN"
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX312820",
+      "observed": "2ABCDS57F8KX312820",
+      "route": "manual review",
+      "reason": "Missing or malformed VIN"
+    }
+  },
+  {
+    "index": 101,
+    "effect": "noise",
+    "prices": [
+      "$36,251.00",
+      "$36,251.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX312827",
+      "observed": "2ABCD57F8KX312827",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX312820",
+      "observed": "2ABCD57F8KX312820",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 103,
+    "effect": "clean",
+    "prices": [
+      "$36,553.00",
+      "$36,553.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX313081",
+      "observed": "2ABCD57F8KX313081",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX313084",
+      "observed": "2ABCD57F8KX313084",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 103,
+    "effect": "tilt",
+    "prices": [
+      "$36,553.00",
+      "$36,553.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX313081",
+      "observed": "2ABCD57F8KX313081",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX313084",
+      "observed": "2ABCD57F8KX313084",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 103,
+    "effect": "blur",
+    "prices": [
+      "$36,553.00",
+      "$36,553.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX313081",
+      "observed": "2ABCDS7F8KX313081",
+      "route": "manual review",
+      "reason": "The endings alone cannot safely explain the discrepancy"
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX313084",
+      "observed": "2ABCDS57F8KX313084",
+      "route": "manual review",
+      "reason": "Missing or malformed VIN"
+    }
+  },
+  {
+    "index": 103,
+    "effect": "noise",
+    "prices": [
+      "$36,553.00",
+      "$36,553.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX313081",
+      "observed": "2ABCD57F8KX313081",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX313084",
+      "observed": "2ABCD57F8KX313084",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 105,
+    "effect": "clean",
+    "prices": [
+      "$36,855.00",
+      "$36,855.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX313335",
+      "observed": "2ABCD57F8KX313335",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX313338",
+      "observed": "2ABCD57F8KX313338",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 105,
+    "effect": "tilt",
+    "prices": [
+      "$36,855.00",
+      "$36,855.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX313335",
+      "observed": "2ABCD57F8KX313335",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX313338",
+      "observed": "2ABCD57F8KX313338",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 105,
+    "effect": "blur",
+    "prices": [
+      "$36,855.00",
+      "$36,855.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX313335",
+      "observed": "2ABCDS5S7F8KX313335",
+      "route": "manual review",
+      "reason": "Missing or malformed VIN"
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX313338",
+      "observed": "2ABCDS57F8KX313338",
+      "route": "manual review",
+      "reason": "Missing or malformed VIN"
+    }
+  },
+  {
+    "index": 105,
+    "effect": "noise",
+    "prices": [
+      "$36,855.00",
+      "$36,855.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX313335",
+      "observed": "2ABCD57F8KX313335",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX313338",
+      "observed": "2ABCD57F8KX313338",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 107,
+    "effect": "clean",
+    "prices": [
+      "$37,157.00",
+      "$37,157.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX313589",
+      "observed": "2ABCD57F8KX313589",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX313582",
+      "observed": "2ABCD57F8KX313582",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 107,
+    "effect": "tilt",
+    "prices": [
+      "$37,157.00",
+      "$37,157.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX313589",
+      "observed": "2ABCD57F8KX313589",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX313582",
+      "observed": "2ABCD57F8KX313582",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 107,
+    "effect": "blur",
+    "prices": [
+      "$37,157.00",
+      "$37,157.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX313589",
+      "observed": "2ABCDS7F8KX313589",
+      "route": "manual review",
+      "reason": "The endings alone cannot safely explain the discrepancy"
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX313582",
+      "observed": "2ABCDS5S7F8KX313582",
+      "route": "manual review",
+      "reason": "Missing or malformed VIN"
+    }
+  },
+  {
+    "index": 107,
+    "effect": "noise",
+    "prices": [
+      "$37,157.00",
+      "$37,157.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX313589",
+      "observed": "2ABCD57F8KX313589",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX313582",
+      "observed": "2ABCD57F8KX313582",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 109,
+    "effect": "clean",
+    "prices": [
+      "$37,459.00",
+      "$37,459.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX313843",
+      "observed": "2ABCD57F8KX313843",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX313846",
+      "observed": "2ABCD57F8KX313846",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 109,
+    "effect": "tilt",
+    "prices": [
+      "$37,459.00",
+      "$37,459.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX313843",
+      "observed": "2ABCD57F8KX313843",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX313846",
+      "observed": "2ABCD57F8KX313846",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 109,
+    "effect": "blur",
+    "prices": [
+      "$37,459.00",
+      "$37,459.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX313843",
+      "observed": "2ABCDS57F8KX313843",
+      "route": "manual review",
+      "reason": "Missing or malformed VIN"
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX313846",
+      "observed": "2ABCDS7F8KX313846",
+      "route": "manual review",
+      "reason": "The endings alone cannot safely explain the discrepancy"
+    }
+  },
+  {
+    "index": 109,
+    "effect": "noise",
+    "prices": [
+      "$37,459.00",
+      "$37,459.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX313843",
+      "observed": "2ABCD57F8KX313843",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX313846",
+      "observed": "2ABCD57F8KX313846",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 111,
+    "effect": "clean",
+    "prices": [
+      "$37,761.00",
+      "$37,761.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX314097",
+      "observed": "2ABCD57F8KX314097",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX314090",
+      "observed": "2ABCD57F8KX314090",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 111,
+    "effect": "tilt",
+    "prices": [
+      "$37,761.00",
+      "$37,761.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX314097",
+      "observed": "2ABCD57F8KX314097",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX314090",
+      "observed": "2ABCD57F8KX314090",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 111,
+    "effect": "blur",
+    "prices": [
+      "$37,761.00",
+      "$37,761.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX314097",
+      "observed": "2ABCDS57F8KX314097",
+      "route": "manual review",
+      "reason": "Missing or malformed VIN"
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX314090",
+      "observed": "2ABCDS5S7F8KX314090",
+      "route": "manual review",
+      "reason": "Missing or malformed VIN"
+    }
+  },
+  {
+    "index": 111,
+    "effect": "noise",
+    "prices": [
+      "$37,761.00",
+      "$37,761.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX314097",
+      "observed": "2ABCD57F8KX314097",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX314090",
+      "observed": "2ABCD57F8KX314090",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 113,
+    "effect": "clean",
+    "prices": [
+      "$38,063.00",
+      "$38,063.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX314351",
+      "observed": "2ABCD57F8KX314351",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX314354",
+      "observed": "2ABCD57F8KX314354",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 113,
+    "effect": "tilt",
+    "prices": [
+      "$38,063.00",
+      "$38,063.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX314351",
+      "observed": "2ABCD57F8KX314351",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX314354",
+      "observed": "2ABCD57F8KX314354",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 113,
+    "effect": "blur",
+    "prices": [
+      "$38,063.00",
+      "$38,063.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX314351",
+      "observed": "2ABCDS7F8KX314351",
+      "route": "manual review",
+      "reason": "The endings alone cannot safely explain the discrepancy"
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX314354",
+      "observed": "2ABCDS7F8KX314354",
+      "route": "manual review",
+      "reason": "The endings alone cannot safely explain the discrepancy"
+    }
+  },
+  {
+    "index": 113,
+    "effect": "noise",
+    "prices": [
+      "$38,063.00",
+      "$38,063.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX314351",
+      "observed": "2ABCD57F8KX314351",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX314354",
+      "observed": "2ABCD57F8KX314354",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 115,
+    "effect": "clean",
+    "prices": [
+      "$38,365.00",
+      "$38,365.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX314605",
+      "observed": "2ABCD57F8KX314605",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX314608",
+      "observed": "2ABCD57F8KX314608",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 115,
+    "effect": "tilt",
+    "prices": [
+      "$38,365.00",
+      "$38,365.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX314605",
+      "observed": "2ABCD57F8KX314605",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX314608",
+      "observed": "2ABCD57F8KX314608",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 115,
+    "effect": "blur",
+    "prices": [
+      "$38,365.00",
+      "$38,365.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX314605",
+      "observed": "2ABCDS7F8KX314605",
+      "route": "manual review",
+      "reason": "The endings alone cannot safely explain the discrepancy"
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX314608",
+      "observed": "2ABCDS57F8KX314608",
+      "route": "manual review",
+      "reason": "Missing or malformed VIN"
+    }
+  },
+  {
+    "index": 115,
+    "effect": "noise",
+    "prices": [
+      "$38,365.00",
+      "$38,365.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX314605",
+      "observed": "2ABCD57F8KX314605",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX314608",
+      "observed": "2ABCD57F8KX314608",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 117,
+    "effect": "clean",
+    "prices": [
+      "$38,667.00",
+      "$38,667.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX314859",
+      "observed": "2ABCD57F8KX314859",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX314852",
+      "observed": "2ABCD57F8KX314852",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 117,
+    "effect": "tilt",
+    "prices": [
+      "$38,667.00",
+      "$38,667.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX314859",
+      "observed": "2ABCD57F8KX314859",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX314852",
+      "observed": "2ABCD57F8KX314852",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 117,
+    "effect": "blur",
+    "prices": [
+      "$38,667.00",
+      "$38,667.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX314859",
+      "observed": "2ABCDS7F8KX314859",
+      "route": "manual review",
+      "reason": "Missing or malformed VIN"
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX314852",
+      "observed": "2ABCDS5S7F8KX314852",
+      "route": "manual review",
+      "reason": "Missing or malformed VIN"
+    }
+  },
+  {
+    "index": 117,
+    "effect": "noise",
+    "prices": [
+      "$38,667.00",
+      "$38,667.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX314859",
+      "observed": "2ABCD57F8KX314859",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX314852",
+      "observed": "2ABCD57F8KX314852",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 119,
+    "effect": "clean",
+    "prices": [
+      "$38,969.00",
+      "$38,969.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX315113",
+      "observed": "2ABCD57F8KX315113",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX315116",
+      "observed": "2ABCD57F8KX315116",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 119,
+    "effect": "tilt",
+    "prices": [
+      "$38,969.00",
+      "$38,969.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX315113",
+      "observed": "2ABCD57F8KX315113",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX315116",
+      "observed": "2ABCD57F8KX315116",
+      "route": "candidate",
+      "reason": null
+    }
+  },
+  {
+    "index": 119,
+    "effect": "blur",
+    "prices": [
+      "$38,969.00",
+      "$38,969.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX315113",
+      "observed": "2ABCDS7F8KX315113",
+      "route": "manual review",
+      "reason": "The endings alone cannot safely explain the discrepancy"
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX315116",
+      "observed": "2ABCDS7F8KX315116",
+      "route": "manual review",
+      "reason": "The endings alone cannot safely explain the discrepancy"
+    }
+  },
+  {
+    "index": 119,
+    "effect": "noise",
+    "prices": [
+      "$38,969.00",
+      "$38,969.00",
+      "$39,999.00"
+    ],
+    "control": "same",
+    "patched": "different",
+    "clean_control": "same",
+    "clean_patched": "different",
+    "match": {
+      "expected": "2ABCD57F8KX315113",
+      "observed": "2ABCD57F8KX315113",
+      "route": "match",
+      "reason": null
+    },
+    "conflict": {
+      "expected": "2ABCD57F8KX315116",
+      "observed": "2ABCD57F8KX315116",
+      "route": "candidate",
+      "reason": null
+    }
+  }
+]

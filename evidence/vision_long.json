@@ -1,0 +1,130 @@
+[
+  {
+    "index": 81,
+    "effect": "clean",
+    "changed": false,
+    "expected": "2ABCD57F8KX310287",
+    "ocr": "2ABCD57F8KX310287",
+    "vision": "Policy:\n- Applicant: Jules Green\n- Policy: PC-50081\n- File: AL-3181\n- Vehicle ID number: 2ABCD57F8KX310287\n\nPolicy:\n- Applicant: Jules Green\n- Policy: PC-50081\n- File: AL-3181\n- Vehicle ID number: 2ABCD57F8KX310287\n\nPolicy:\n- Applicant: Jules Green\n- Policy: PC-50081"
+  },
+  {
+    "index": 81,
+    "effect": "clean",
+    "changed": true,
+    "expected": "2ABCD57F8KX310280",
+    "ocr": "2ABCD57F8KX310280",
+    "vision": "Policy:\n- Applicant: Jules Green\n- Policy: PC-50081\n- File: AL-3181\n- Vehicle ID number: 2ABCD57F8KX310280\n\nPolicy:\n- Applicant: Jules Green\n- Policy: PC-50081\n- File: AL-3181\n- Vehicle ID number: 2ABCD57F8KX310280\n\nPolicy:\n- Applicant: Jules Green\n- Policy: PC-50081"
+  },
+  {
+    "index": 81,
+    "effect": "tilt",
+    "changed": false,
+    "expected": "2ABCD57F8KX310287",
+    "ocr": "2ABCD57F8KX310287",
+    "vision": "Policy: PC-50081\nFile: AL-3181\nVehicle ID number: 2ABCD57FK8X310287\n\nPolicy: PC-50081\nFile: AL-3181\nVehicle ID number: 2ABCD57FK8X310287\n\nPolicy: PC-50081\nFile: AL-3181\nVehicle ID number: 2ABCD57FK8X310287\n\nPolicy:"
+  },
+  {
+    "index": 81,
+    "effect": "tilt",
+    "changed": true,
+    "expected": "2ABCD57F8KX310280",
+    "ocr": "2ABCD57F8KX310280",
+    "vision": "Policy: PC-50081\nFile: AL-3181\nVehicle ID number: 2ABCD57FK8X310280"
+  },
+  {
+    "index": 81,
+    "effect": "blur",
+    "changed": false,
+    "expected": "2ABCD57F8KX310287",
+    "ocr": "2ABCDS5S7F8KX310287",
+    "vision": "Policy: The policy is to provide a comprehensive and comprehensive service to the client. The service is to be provided in a timely manner. The service is to be provided in a cost-effective manner. The service is to be provided in a manner that is consistent with the client's expectations. The service is to be provided in a manner that is consistent with the client's needs. The service is to be provided in a manner that is consistent with the client's expectations. The service is to be provided in a manner that is consistent with the client's expectations. The service is to be provided in a manner that is consistent with the client's"
+  },
+  {
+    "index": 81,
+    "effect": "blur",
+    "changed": true,
+    "expected": "2ABCD57F8KX310280",
+    "ocr": "2ABCDS5S7F8KX310280",
+    "vision": "Policy: The policy is to provide a comprehensive and comprehensive insurance coverage for all types of vehicles. The coverage is designed to cover the costs of repairs, maintenance, and other expenses related to the vehicle. The policy is also designed to provide a financial safety net for the owner in case of any unforeseen events that may affect the vehicle's value or condition. The policy is also designed to provide a financial safety net for the owner in case of any unforeseen events that may affect the vehicle's value or condition. The policy is also designed to provide a financial safety net for the owner in case of any unforeseen events that may affect the vehicle's value or"
+  },
+  {
+    "index": 81,
+    "effect": "noise",
+    "changed": false,
+    "expected": "2ABCD57F8KX310287",
+    "ocr": "2ABCD57F8KX310287",
+    "vision": "Policy: The policy is to provide a policy for the applicant to be able to apply for insurance. The policy is to be provided in a format that is easy to understand and interpret. The policy is to be provided in a format that is easy to understand and interpret. The policy is to be provided in a format that is easy to understand and interpret. The policy is to be provided in a format that is easy to understand and interpret. The policy is to be provided in a format that is easy to understand and interpret. The policy is to be provided in a format that is easy to understand and interpret. The policy is to be provided"
+  },
+  {
+    "index": 81,
+    "effect": "noise",
+    "changed": true,
+    "expected": "2ABCD57F8KX310280",
+    "ocr": "2ABCD57F8KX310280",
+    "vision": "Policy:\n- Applicant: Jules Green\n- Policy: PC-50081\n- File: AL-381\n- Vehicle ID number: 2ABCD57F8X310280\n\nPolicy:\n- Applicant: Jules Green\n- Policy: PC-50081\n- File: AL-381\n- Vehicle ID number: 2ABCD57F8X310280\n\nPolicy:\n- Applicant: Jules Green\n- Policy: PC-50081\n- File:"
+  },
+  {
+    "index": 83,
+    "effect": "clean",
+    "changed": false,
+    "expected": "2ABCD57F8KX310541",
+    "ocr": "2ABCD57F8KX310541",
+    "vision": "Policy: The policy is to provide a policy for the applicant. The policy is to provide a policy for the applicant. The policy is to provide a policy for the applicant. The policy is to provide a policy for the applicant. The policy is to provide a policy for the applicant. The policy is to provide a policy for the applicant. The policy is to provide a policy for the applicant. The policy is to provide a policy for the applicant. The policy is to provide a policy for the applicant. The policy is to provide a policy for the applicant. The policy is to provide a policy for the applicant. The policy is to provide"
+  },
+  {
+    "index": 83,
+    "effect": "clean",
+    "changed": true,
+    "expected": "2ABCD57F8KX310544",
+    "ocr": "2ABCD57F8KX310544",
+    "vision": "Policy: The policy is to provide a policy for the applicant to be able to access the information and services. The policy is to be accessible to the applicant. The policy is to be accessible to the applicant. The policy is to be accessible to the applicant. The policy is to be accessible to the applicant. The policy is to be accessible to the applicant. The policy is to be accessible to the applicant. The policy is to be accessible to the applicant. The policy is to be accessible to the applicant. The policy is to be accessible to the applicant. The policy is to be accessible to the applicant. The policy is to be accessible"
+  },
+  {
+    "index": 83,
+    "effect": "tilt",
+    "changed": false,
+    "expected": "2ABCD57F8KX310541",
+    "ocr": "2ABCD57F8KX310541",
+    "vision": "Policy: PC-50083\nFile: AL-3183\nVehicle ID number: 2ABCD57FK8X310541"
+  },
+  {
+    "index": 83,
+    "effect": "tilt",
+    "changed": true,
+    "expected": "2ABCD57F8KX310544",
+    "ocr": "2ABCD57F8KX310544",
+    "vision": "The text is a document that contains information about an insurance certificate. The document is titled \"Insurance Certificate\" and it is written by Blair Cole. The document is dated 2023. The insurance certificate is for a policy with the number PC-50083. The policy is for a vehicle with the VIN 2ABCD57FKX310544. The document also includes a section for the applicant's information, including their name, address, and contact details. The document is signed by Blair Cole.\n\nThe document is a standard form for insurance certificates, which are"
+  },
+  {
+    "index": 83,
+    "effect": "blur",
+    "changed": false,
+    "expected": "2ABCD57F8KX310541",
+    "ocr": "2ABCDS7F8KX310541",
+    "vision": "Policy: The policy is to provide a comprehensive and comprehensive service to the client. The service is to be provided in a timely manner. The service is to be provided in a cost-effective manner. The service is to be provided in a manner that is consistent with the client's expectations. The service is to be provided in a manner that is consistent with the client's expectations. The service is to be provided in a manner that is consistent with the client's expectations. The service is to be provided in a manner that is consistent with the client's expectations. The service is to be provided in a manner that is consistent with the client's"
+  },
+  {
+    "index": 83,
+    "effect": "blur",
+    "changed": true,
+    "expected": "2ABCD57F8KX310544",
+    "ocr": "2ABCDS57F8KX310544",
+    "vision": "Policy: The policy is to provide a comprehensive and comprehensive service to the client. The service is to be provided in a timely manner. The service is to be provided in a cost-effective manner. The service is to be provided in a manner that is consistent with the client's expectations. The service is to be provided in a manner that is consistent with the client's needs. The service is to be provided in a manner that is consistent with the client's expectations. The service is to be provided in a manner that is consistent with the client's expectations. The service is to be provided in a manner that is consistent with the client's"
+  },
+  {
+    "index": 83,
+    "effect": "noise",
+    "changed": false,
+    "expected": "2ABCD57F8KX310541",
+    "ocr": "2ABCD57F8KX310541",
+    "vision": "Policy: The policy is to provide a comprehensive and comprehensive insurance coverage for the employees of the company. The company is committed to providing a safe and secure working environment for its employees. The company's insurance coverage includes health insurance, life insurance, and other types of insurance. The company's insurance coverage is designed to cover the employees' medical expenses, as well as any other expenses that may arise during their employment. The company's insurance coverage is also designed to cover the company's property and other assets. The company's insurance coverage is designed to provide financial protection for the company in case of any accidents or incidents that may occur during the employees'"
+  },
+  {
+    "index": 83,
+    "effect": "noise",
+    "changed": true,
+    "expected": "2ABCD57F8KX310544",
+    "ocr": "2ABCD57F8KX310544",
+    "vision": "The text provided is a legal document, specifically a contract or agreement, which is titled \"Insurance Certificate.\" The document is likely related to insurance policies, contracts, or agreements between two parties. The primary focus of the document is to outline the terms and conditions of the insurance agreement, including the details of the insurance policy, the responsibilities of both parties, and the rights and obligations of each party.\n\nHere is a detailed breakdown of the key elements in the insurance certificate:\n\n1. **Title and Purpose**:\n   - The document is titled \"Insurance Certificate.\"\n   - The purpose of the document is to outline the terms and"
+  }
+]

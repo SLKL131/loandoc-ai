@@ -10,6 +10,8 @@ The walkthrough and replay show recorded examples. Open downloaded HTML files lo
 
 ## Findings
 
+**Scan quality changed the review workload.** In a [paired study and replication](EVALUATION.md), the rules identified 58/80 VIN conflicts, with no false conflict flags in 80 controls. All 40 blurred packets required manual review. The report also covers a local SmolVLM pilot and a separate synthetic price-edit screen. The videos above show earlier experiments.
+
 **The parser improved on unfamiliar layouts.** On 60 synthetic pages reserved for testing, denoising and broader field labels raised exact field matches from 172/240 to 233/240. Even so, five of ten planted VIN discrepancies still required a person to investigate.
 
 **Templates won the routine follow-up comparison.** The template covered exactly the requested topics in six of six cases. Qwen3 did so in four of six. The validator blocked both overbroad drafts. Start with a template for these narrow requests.
@@ -95,7 +97,9 @@ The original [layout report](LoanDoc_Layout_Test.html?raw=true) compares two rep
 
 | Command | Output |
 | --- | --- |
-| `python -m unittest -v` | 25 offline tests including scripted model failures and rescoring the archived OCR records |
+| `python -m unittest -v` | 31 offline tests including scripted model failures and rescoring the archived OCR records |
+| `python summarize.py` | Rescore the archived paired, price and vision trials |
+| `python paired.py` | Generate paired stress tests and replication under demo/ |
 | `python run.py --evaluate` | Live VIN workflow using saved OCR data |
 | `python run.py --followup` | Template and live model comparison in demo/followup.json |
 | `python run.py --fresh` | Regenerate original scans, run OCR and repeat the live VIN suite |
@@ -108,4 +112,4 @@ Fresh scans require Tesseract with English data on PATH or in the usual Windows 
 
 ## Scope
 
-Independent, AI-assisted portfolio project. Use fictional data only. The software assumes pre-grouped, single-page forms. It does not authenticate documents, detect fraud, segment mixed application bundles or establish accuracy on real loans. The model is text-only. Reviewers must inspect the original records.
+Independent, AI-assisted portfolio project. Use fictional data only. The software assumes pre-grouped, single-page forms. It does not authenticate documents, detect fraud, segment mixed application bundles or establish accuracy on real loans. The VIN drafting model is text-only. The optional vision study runs separately. Reviewers must inspect the original records.
